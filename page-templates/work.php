@@ -63,7 +63,7 @@
         <p><strong>Launch Date:</strong> <?php echo acf_esc_html(get_field('date'));?> </p>
         <?php endif; ?>
         <?php
-        $wcag = get_field( 'wcag_passs' );
+        $wcag = get_field( 'wcag_pass' );
         $dir = get_template_directory_uri();
         if ( $wcag === 'one' ): ?>
         <p> <img class="wcag" src="<?php echo $dir; ?>/assets/images/wcag2.1AA.svg?ver=1a" alt="This library website meets WCAG 2.1 AA accessibility standards"> </p>
@@ -129,7 +129,7 @@
         <p><strong>Launch Date:</strong> <?php echo acf_esc_html(get_field('date'));?> </p>
         <?php endif; ?>
         <?php
-        $wcag = get_field( 'wcag_passs' );
+        $wcag = get_field( 'wcag_pass' );
         $dir = get_template_directory_uri();
         if ( $wcag === 'one' ): ?>
         <p> <img class="wcag" src="<?php echo $dir; ?>/assets/images/wcag2.1AA.svg?ver=1a" alt="This library website meets WCAG 2.1 AA accessibility standards"> </p>
