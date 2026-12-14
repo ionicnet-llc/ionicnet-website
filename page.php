@@ -1,0 +1,54 @@
+<?php get_header(); ?>
+<div class="postarea">
+ <div class="container">
+  <div class="row">
+   <div class="col-12">
+    <h1 class="page-title">
+     <?php the_title(); ?>
+    </h1>
+    <?php if (have_posts()) : while (have_posts()) : the_post(); ?>
+    <?php the_content(__('Read more', 'ionicnet'));?>
+    <?php edit_post_link(__('(Edit)', 'ionicnet'), '', ''); ?>
+    <?php endwhile; endif; ?>
+   </div>
+  </div>
+
+  <?php if(have_rows('services')): ?>
+  <div class="home-services m-0 p-0" style="background:none">
+
+    <div class="row">
+     <?php while(have_rows('services')): the_row(); ?>
+     <div class="col-md-6 mb-5">
+      <?php if( get_sub_field('page_link')): ?>
+      <a class="hvr-float" href="<?php echo (get_sub_field('page_link'));?>">
+      <?php endif; ?>
+      <div class="home-single-service p-5 h-100" >
+       <div class="row align-items-center mb-3">
+        <div class="col-md-9">
+         <h2 class="h3 mb-0"><?php echo acf_esc_html(get_sub_field('title'));?></h2>
+        </div>
+        <div class="col-md-3 text-end">
+         <?php if( get_sub_field('service_icon')): ?>
+         <span class="service-icon"> <img src="<?php echo get_sub_field('service_icon'); ?>" alt=""> </span>
+         <?php endif; ?>
+        </div>
+       </div>
+       <?php echo acf_esc_html(get_sub_field('text'));?>
+       <div class="icon-circle2"><i class="fa-solid fa-arrow-up-right-from-square"></i> </div>
+      </div>
+      <?php if( get_sub_field('page_link')): ?>
+      </a>
+      <?php endif; ?>
+     </div>
+     <?php endwhile; ?>
+    </div>
+   </div>
+
+  <?php endif; ?>
+    <div class="row gx-lg-5">
+   <div class="col-md-6"> <?php echo acf_esc_html(get_field('thalita'));?> </div>
+   <div class="col-md-6"> <?php echo acf_esc_html(get_field('harrison'));?> </div>
+  </div>
+ </div>
+</div>
+<?php get_footer(); ?>

@@ -1,0 +1,93 @@
+<?php
+/**
+ * Template Name: Other Projects
+ */
+?>
+<?php get_header(); ?>
+<div class="postarea">
+ <div class="container">
+  <div class="row">
+   <div class="col-md-12 mb-5">
+    <h1>
+     <?php the_title(); ?>
+    </h1>
+    <?php if (have_posts()) : while (have_posts()) : the_post(); ?>
+    <?php the_content(__('Read more', 'ionicnet'));?>
+    <?php edit_post_link(__('(Edit)', 'ionicnet'), '', ''); ?>
+    <?php endwhile; endif; ?>
+   </div>
+  </div>
+  <?php if(have_rows('info_box')): ?>
+  <div class="row">
+   <?php while(have_rows('info_box')): the_row(); ?>
+   <div class="col-md-6 mb-5">
+    <div class="info-box p-5 text-center">
+     <?php if( get_sub_field('service_icon')): ?>
+     <span class="service-icon"> <img src="<?php echo get_sub_field('service_icon'); ?>" alt=""> </span>
+     <?php endif; ?>
+     <h2><?php echo acf_esc_html(get_sub_field('title'));?></h2>
+     <?php echo acf_esc_html(get_sub_field('text'));?> </div>
+   </div>
+   <?php endwhile; ?>
+  </div>
+  <?php endif; ?>
+ </div>
+ <div class="portfolio-area">
+  <div class="container-fluid mt-5">
+   <div class="row g-5">
+    <?php
+    $recent = new WP_Query( [
+     'post_type' => 'portfolio',
+     'tax_query' => [
+      [
+       'taxonomy' => 'portfolio_category',
+       'field' => 'slug',
+       'terms' => 'libraries',
+       'operator' => 'NOT IN',
+      ]
+     ],
+     'posts_per_page' => -1
+    ] );
+
+    while ( $recent->have_posts() ): $recent->the_post();
+    $medium = wp_get_attachment_image_src( get_post_thumbnail_id(), 'portfolio' );
+    $full = wp_get_attachment_image_src( get_post_thumbnail_id(), 'full' );
+    ?>
+    <div class="col-md-6 col-xl-4 col-xxl-3 mb-4">
+     <div class="single-portfolio-screen">
+      <div class="row align-items-center project-block">
+       <div class="col-lg-6 mb-4 mb-md-0">
+        <h2>
+         <?php the_title(); ?>
+        </h2>
+        <?php if(get_field('cms_used')): ?>
+        <p><strong>CMS:</strong> Custom <?php echo acf_esc_html(get_field('cms_used'));?> </p>
+        <?php else: ?>
+        <p><strong>CMS:</strong> Custom Wordpress </p>
+        <?php endif; ?>
+        <p><strong>Location:</strong> <?php echo acf_esc_html(get_field('client_location'));?> </p>
+        <?php if(get_field('date')): ?>
+        <p><strong>Launch Date:</strong> <?php echo acf_esc_html(get_field('date'));?> </p>
+        <?php endif; ?>
+        <?php
+        $wcag = get_field( 'wcag_pass' );
+        $dir = get_template_directory_uri();
+        if ( $wcag === 'one' ): ?>
+        <p> <img class="wcag" src="<?php echo $dir; ?>/assets/images/wcag2.1AA.svg?ver=1a" alt="This library website meets WCAG 2.1 AA accessibility standards"> </p>
+        <?php elseif ($wcag === 'two') : ?>
+        <p> <img class="wcag" src="<?php echo $dir; ?>/assets/images/wcag2.2AA.svg?ver=1a" alt="This library website meets WCAG 2.2 AA accessibility standards"> </p>
+        <?php endif; ?>
+        <a href="<?php echo esc_url($full[0]); ?>" data-fancybox="gallery" class="btn btn-primary mt-2 mt-lg-5">Zoom Screenshot</a> </div>
+       <div class="col-lg-6 text-center">
+        <div class="tilted-image-wrapper">  <img src="<?php echo esc_url($medium[0]); ?>" alt="<?php echo esc_attr(get_the_title()); ?>" class="tilted-image img-fluid"> </div>
+       </div>
+       <?php edit_post_link(__('(Edit)', 'ionicnet'), '', ''); ?>
+      </div>
+     </div>
+    </div>
+    <?php endwhile; ?>
+   </div>
+  </div>
+ </div>
+</div>
+<?php get_footer(); ?>
