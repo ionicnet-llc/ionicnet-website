@@ -71,7 +71,7 @@ h1, h2, h3, h4, h5, h6, .h1,.h2,.h3,.h4,.h5,.h6 { margin-bottom: .5rem; }
   h3, .h3 { font-size: 2rem; }
   h4, .h4 { font-size: 1.8rem; }
   h5, .h5 { font-size: 1.6rem; }
-  h6, .h6 { font-size: 1.4rem; }
+  h6, .h6 { font-size: 1.6rem; }
 }
 
 
@@ -103,7 +103,7 @@ b,strong{font-weight: 600}
 header{border-bottom: .1rem solid #ccc}
 header{padding:3rem 0}
 .ioniclogo{font-family: "Outfit", sans-serif; color:#171717; font-size:4rem; display: block;line-height:1; margin-bottom: .5rem}
-.top-logo span{font-size: 1.4rem; font-weight:600; line-height:1.1}
+.top-logo span{font-size: 1.6rem; font-weight:600; line-height:1.1}
 .ioniclogofooter{font-family: "Outfit", sans-serif; color:#ffff; font-size:4rem;display: block}
 .ioniclogo i, .ioniclogofooter i{color: #d80b6f; margin-left: -.2rem; font-size: 1rem  }
 .badges{max-height:auto; display: inline-block;width: 100%; max-width: 20rem}
@@ -242,7 +242,7 @@ img.alignleft { padding: 0px; margin: 0px 15px 10px 0px; display: inline; }
 .gallery-columns-8 .gallery-item { max-width: 12.5%; }
 .gallery-columns-9 .gallery-item { max-width: 11.11%; }
 .gallery-icon img { margin: 0 auto; }
-.gallery-caption { color: #686868; display: block; font-size: 13px; font-size: 0.8125rem; font-style: italic; line-height: 1.6153846154; padding-top: 0.5384615385em; }
+.gallery-caption { color: #686868; display: block; font-size: 16px; font-size: 1.6rem; font-style: italic; line-height: 1.6153846154; padding-top: 0.5384615385em; }
 .gallery-columns-6 .gallery-caption, .gallery-columns-7 .gallery-caption, .gallery-columns-8 .gallery-caption, .gallery-columns-9 .gallery-caption { display: none; }
 
 
@@ -333,7 +333,7 @@ img.alignleft { padding: 0px; margin: 0px 15px 10px 0px; display: inline; }
 footer{margin-top:3rem; background:#171717; color: #fff; border-top: .5rem solid #d80b6f; padding: 4rem 0 }
 .footer a{color: #fff}
 #logo img, h1.logo img { display:block; margin-bottom: 4px; max-width:170px; height:auto }
-#logo h1, h1.logo { margin: 0;  text-align:left !important; font-size: 1.5rem }
+#logo h1, h1.logo { margin: 0;  text-align:left !important; font-size: 1.6rem }
 #logo a { display: inline-block;line-height: normal; width: 100%}
 #logo a:hover { background: none; }
 .socials a{color: #fff; font-size: 4rem; text-decoration: none; display: inline-block; margin: 0 1.5rem}
@@ -383,7 +383,7 @@ table .fa-x{color: #A71F21; font-size: 2rem}
 }
 .cat-btn a{display: inline-block; padding: .6rem 1.8rem; border-radius: 3rem; margin-right: 1rem; background: #FDE6EE; color: #000; text-decoration: none; margin-bottom: 1rem; font-size: 1.6rem;}
 .cat-btn a:hover{ background:#E70358; color: #fff;}
-.cat-btn2{display: inline-block; padding: .6rem 1.8rem; border-radius: 3rem; margin-right: 1rem; background: #FDE6EE; color: #000; text-decoration: none; margin-bottom: 1rem; font-size: 1.5rem; white-space: nowrap  }
+.cat-btn2{display: inline-block; padding: .6rem 1.8rem; border-radius: 3rem; margin-right: 1rem; background: #FDE6EE; color: #000; text-decoration: none; margin-bottom: 1rem; font-size: 1.6rem; white-space: nowrap  }
 
 .single-blog-list{height: 100%; position: relative}
 .single-blog-list h2{font-size: 1.8rem; font-weight: 700}

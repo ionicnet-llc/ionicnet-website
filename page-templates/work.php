@@ -56,7 +56,7 @@
         <?php if(get_field('cms_used')): ?>
         <p><strong>CMS:</strong> Custom <?php echo acf_esc_html(get_field('cms_used'));?> </p>
         <?php else: ?>
-        <p><strong>CMS:</strong> Custom Wordpress </p>
+        <p><strong>CMS:</strong> Custom WordPress </p>
         <?php endif; ?>
         <p><strong>Location:</strong> <?php echo acf_esc_html(get_field('client_location'));?> </p>
         <?php if(get_field('date')): ?>
@@ -70,9 +70,9 @@
         <?php elseif ($wcag === 'two') : ?>
         <p> <img class="wcag" src="<?php echo $dir; ?>/assets/images/wcag2.2AA.svg?ver=1a" alt="This library website meets WCAG 2.2 AA accessibility standards"> </p>
         <?php endif; ?>
-        <a href="<?php echo esc_url($full[0]); ?>" data-fancybox="gallery" class="btn btn-primary mt-2 mt-lg-5">Zoom Screenshot</a> </div>
+        <?php if ( $full ) : ?><a href="<?php echo esc_url($full[0]); ?>" data-fancybox="gallery" class="btn btn-primary mt-2 mt-lg-5">Zoom Screenshot<span class="visually-hidden">: <?php the_title(); ?></span></a><?php endif; ?> </div>
        <div class="col-lg-6 text-center">
-        <div class="tilted-image-wrapper"> <img src="<?php echo esc_url($medium[0]); ?>" alt="<?php echo esc_attr(get_the_title()); ?>" class="tilted-image img-fluid"> </div>
+        <div class="tilted-image-wrapper"> <?php if ( $medium ) : ?><img src="<?php echo esc_url($medium[0]); ?>" width="<?php echo (int) $medium[1]; ?>" height="<?php echo (int) $medium[2]; ?>" loading="lazy" decoding="async" alt="<?php echo esc_attr(get_the_title()); ?>" class="tilted-image img-fluid"><?php endif; ?> </div>
        </div>
        <?php edit_post_link(__('(Edit)', 'ionicnet'), '', ''); ?>
       </div>
@@ -122,7 +122,7 @@
         <?php if(get_field('cms_used')): ?>
         <p><strong>CMS:</strong> Custom <?php echo acf_esc_html(get_field('cms_used'));?> </p>
         <?php else: ?>
-        <p><strong>CMS:</strong> Custom Wordpress </p>
+        <p><strong>CMS:</strong> Custom WordPress </p>
         <?php endif; ?>
         <p><strong>Location:</strong> <?php echo acf_esc_html(get_field('client_location'));?> </p>
         <?php if(get_field('date')): ?>
@@ -136,9 +136,9 @@
         <?php elseif ($wcag === 'two') : ?>
         <p> <img class="wcag" src="<?php echo $dir; ?>/assets/images/wcag2.2AA.svg?ver=1a" alt="This library website meets WCAG 2.2 AA accessibility standards"> </p>
         <?php endif; ?>
-        <a href="<?php echo esc_url($full[0]); ?>" data-fancybox="gallery" class="btn btn-primary mt-2 mt-lg-5">Zoom Screenshot</a> </div>
+        <?php if ( $full ) : ?><a href="<?php echo esc_url($full[0]); ?>" data-fancybox="gallery" class="btn btn-primary mt-2 mt-lg-5">Zoom Screenshot<span class="visually-hidden">: <?php the_title(); ?></span></a><?php endif; ?> </div>
        <div class="col-lg-6 text-center">
-        <div class="tilted-image-wrapper"> <img src="<?php echo esc_url($medium[0]); ?>" alt="<?php echo esc_attr(get_the_title()); ?>" class="tilted-image img-fluid"> </div>
+        <div class="tilted-image-wrapper"> <?php if ( $medium ) : ?><img src="<?php echo esc_url($medium[0]); ?>" width="<?php echo (int) $medium[1]; ?>" height="<?php echo (int) $medium[2]; ?>" loading="lazy" decoding="async" alt="<?php echo esc_attr(get_the_title()); ?>" class="tilted-image img-fluid"><?php endif; ?> </div>
        </div>
        <?php edit_post_link(__('(Edit)', 'ionicnet'), '', ''); ?>
       </div>

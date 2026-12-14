@@ -53,11 +53,11 @@
                 </article>
               <?php endwhile; ?>
 
-              <nav class="pagination mt-4">
-                <?php the_posts_pagination(); ?>
-              </nav>
+              <div class="pagination mt-4">
+                <?php the_posts_pagination( [ 'mid_size' => 2, 'prev_text' => __( '« Prev', 'ionicnet' ), 'next_text' => __( 'Next »', 'ionicnet' ) ] ); ?>
+              </div>
             <?php else : ?>
-              <p><?php _e('No posts found.', 'ionicnet'); ?></p>
+              <p><?php esc_html_e('No posts found.', 'ionicnet'); ?></p>
             <?php endif; ?>
 
           </div>
@@ -72,23 +72,4 @@
     </div>
   </div>
 </div>
-<?php if (have_posts()) : ?>
-  <?php while (have_posts()) : the_post(); ?>
-    <!-- Your article loop content here -->
-  <?php endwhile; ?>
-
-  <!-- Pagination -->
-  <nav class="pagination mt-4" aria-label="Post navigation">
-    <?php
-      the_posts_pagination([
-        'mid_size'  => 2,
-        'prev_text' => __('« Prev', 'ionicnet'),
-        'next_text' => __('Next »', 'ionicnet'),
-      ]);
-    ?>
-  </nav>
-<?php else : ?>
-  <p><?php _e('No posts found.', 'ionicnet'); ?></p>
-<?php endif; ?>
-
 <?php get_footer(); ?>

@@ -66,7 +66,7 @@
          }
         }
         ?>
-      <h3> <span class="li-center"> <i class="<?php echo esc_attr($icon_class); ?>"></i> <a href="<?php the_permalink(); ?>">
+      <h3> <span class="li-center"> <i class="<?php echo esc_attr($icon_class); ?>" aria-hidden="true"></i> <a href="<?php the_permalink(); ?>">
        <?php the_title(); ?>
        </a> </span> </h3>
       <?php

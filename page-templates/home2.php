@@ -40,7 +40,7 @@
  <div class="col-md-4">
   <h2>
   <?php echo acf_esc_html(get_field('er_title'));?>
-  <h2>
+  </h2>
  </div>
  <div class="col-md-7 offset-md-1"> <?php echo acf_esc_html(get_field('er_text'));?> </div>
 </div>
@@ -62,7 +62,7 @@
    <?php the_excerpt();?>
    
    <div class="icon-circle">
-  <i class="fa-solid fa-angle-right"></i>
+  <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
 </div>
    
   </div>

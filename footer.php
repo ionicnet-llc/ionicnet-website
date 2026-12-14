@@ -41,8 +41,10 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 </script>
-<!-- Fancybox JS -->
+<?php if ( is_page_template( array( 'page-templates/work.php', 'page-templates/other-projects.php' ) ) ) : ?>
+<!-- Fancybox JS (only on pages with screenshot galleries) -->
 <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js" defer></script>
+<?php endif; ?>
 
 <script>
 /* === Accessible Mobile Menu === */
@@ -92,6 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
         submenu.classList.remove('active');
       });
       mobileMenuButton.classList.remove('active');
+      mobileMenuButton.setAttribute('aria-expanded', 'false');
     }
   }
 
@@ -99,6 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
     mobileMenuButton.classList.toggle('active');
     navMenu.style.display =
       navMenu.style.display === 'none' || !navMenu.style.display ? 'block' : 'none';
+    mobileMenuButton.setAttribute('aria-expanded', navMenu.style.display === 'block' ? 'true' : 'false');
     if (navMenu.style.display === 'none') closeAllSubmenus();
   });
 
@@ -129,6 +133,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (isMobile) {
         navMenu.style.display = 'none';
         mobileMenuButton.classList.remove('active');
+        mobileMenuButton.setAttribute('aria-expanded', 'false');
       }
     }
   });
@@ -141,25 +146,33 @@ document.addEventListener('DOMContentLoaded', () => {
   handleResize();
 });
 
-/* === Quform Accessibility Enhancements === */
-/* (kept identical to your version; only whitespace adjusted for readability) */
 </script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
 
   const urlRegex = /(https?:\/\/[^\s,)]+)/g;
 
-  document.querySelectorAll('.quform-option-text').forEach(function(el) {
-    
-    // Only modify the visible text node, not attributes
-    const originalText = el.textContent;
-
-    const updatedHTML = originalText.replace(urlRegex, function(url) {
-      return '<a href="' + url + '" target="_blank" rel="noopener" onclick="event.stopPropagation();">' + url + '</a>';
+  /* Turn plain URLs in Quform option labels into links, building nodes so no text is parsed as HTML. */
+  document.querySelectorAll('.quform-option-text').forEach(function (el) {
+    const text = el.textContent;
+    if (!urlRegex.test(text)) return;
+    urlRegex.lastIndex = 0;
+    const frag = document.createDocumentFragment();
+    let last = 0;
+    text.replace(urlRegex, function (url, _m, offset) {
+      frag.append(text.slice(last, offset));
+      const a = document.createElement('a');
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = url;
+      a.addEventListener('click', function (event) { event.stopPropagation(); });
+      frag.append(a);
+      last = offset + url.length;
+      return url;
     });
-
-    el.innerHTML = updatedHTML;
-
+    frag.append(text.slice(last));
+    el.replaceChildren(frag);
   });
 
 });
