@@ -1,0 +1,33 @@
+/* IonicNet Case Studies | inc/case-studies/case-studies.css | 1.0 (12/14/26) | joined into production.css by inc/js-bundle */
+.case-study .cs-summary { margin-bottom: 4rem; }
+.case-study .cs-facts { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin: 0 0 2.5rem; padding: 0; }
+.case-study .cs-facts dt { font-weight: 700; font-size: 1.6rem; color: #595959; text-transform: uppercase; letter-spacing: .05em; }
+.case-study .cs-facts dd { margin: 0; font-size: 1.8rem; }
+.case-study .cs-intro { max-width: 80rem; }
+.case-study .cs-highlights { list-style: none; margin: 3rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); gap: 2rem; }
+.case-study .cs-highlights li { background: #f6f6f7; border-radius: 1.2rem; padding: 2rem 2.4rem; margin: 0; }
+.case-study .cs-hl-label { display: block; font-weight: 700; font-size: 1.8rem; margin-bottom: 1.2rem; }
+.case-study .cs-hl-values { display: flex; gap: 2rem; flex-wrap: wrap; }
+.case-study .cs-hl-before, .case-study .cs-hl-after { font-family: "Outfit", sans-serif; font-size: 3.2rem; font-weight: 700; line-height: 1.1; }
+.case-study .cs-hl-before { color: #595959; }
+.case-study .cs-hl-after { color: #a3084f; }
+.case-study .cs-hl-tag { display: block; font-family: "Kumbh Sans", sans-serif; font-size: 1.6rem; font-weight: 600; color: #333; }
+.case-study .cs-compare { padding: 4rem 0; border-top: 1px solid #ddd; }
+.case-study .cs-compare > h2 { margin-bottom: 2.5rem; }
+.case-study .cs-side { margin-bottom: 3rem; }
+.case-study .cs-side h3 { margin-bottom: 1.5rem; }
+.case-study .cs-tag { display: inline-block; font-size: 1.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: .4rem 1.4rem; border-radius: 3rem; }
+.case-study .cs-before .cs-tag { background: #eeeeee; color: #333333; }
+.case-study .cs-after .cs-tag { background: #fde6ee; color: #8a0646; }
+.case-study .cs-side a[data-lightbox] { display: block; margin-bottom: 2rem; border-radius: 1rem; overflow: hidden; box-shadow: 0 .4rem 2rem rgba(0,0,0,.12); }
+.case-study .cs-shot { display: block; width: 100%; height: auto; }
+.case-study .cs-results { padding: 4rem 0; border-top: 1px solid #ddd; }
+.case-study .cs-table-wrap { overflow-x: auto; }
+.case-study .cs-table-wrap:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+.case-study .cs-table { width: 100%; border-collapse: collapse; font-size: 1.7rem; }
+.case-study .cs-table th, .case-study .cs-table td { padding: 1.2rem 1.6rem; border-bottom: 1px solid #ddd; text-align: left; vertical-align: top; }
+.case-study .cs-table thead th { background: #332e37; color: #fff; }
+.case-study .cs-table tbody th { font-weight: 600; }
+.case-study .cs-table td:last-child { color: #8a0646; font-weight: 700; }
+.case-study .cs-measured { margin-top: 2rem; color: #444; font-size: 1.6rem; }
+@media (min-width: 768px) { .case-study .cs-side { margin-bottom: 0; } }

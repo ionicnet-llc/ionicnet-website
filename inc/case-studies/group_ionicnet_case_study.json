@@ -1,0 +1,210 @@
+{
+ "key": "group_ionicnet_case_study",
+ "title": "Case Study",
+ "fields": [
+  {
+   "key": "field_ioncs_thumb",
+   "label": "Featured image",
+   "name": "_thumbnail_id",
+   "type": "image",
+   "instructions": "Exactly 1200 \u00d7 630 pixels. Used in listings and when the page is shared.",
+   "required": 0,
+   "return_format": "id",
+   "library": "all",
+   "min_width": 1200,
+   "min_height": 630,
+   "max_width": 1200,
+   "max_height": 630,
+   "mime_types": "jpg,jpeg,png,webp",
+   "preview_size": "medium"
+  },
+  {
+   "key": "field_ioncs_client",
+   "label": "Client",
+   "name": "cs_client",
+   "type": "text",
+   "instructions": "Organization name.",
+   "required": 1,
+   "placeholder": "Example Public Library"
+  },
+  {
+   "key": "field_ioncs_location",
+   "label": "Location",
+   "name": "cs_location",
+   "type": "text",
+   "instructions": "",
+   "required": 0,
+   "placeholder": "Town, NJ"
+  },
+  {
+   "key": "field_ioncs_launch",
+   "label": "Launch date",
+   "name": "cs_launch",
+   "type": "date_picker",
+   "instructions": "When the new site went live.",
+   "display_format": "F Y",
+   "return_format": "F Y",
+   "first_day": 0
+  },
+  {
+   "key": "field_ioncs_services",
+   "label": "Services",
+   "name": "cs_services",
+   "type": "text",
+   "instructions": "What IonicNet did, separated by commas.",
+   "required": 0,
+   "placeholder": "Website redesign, accessibility remediation, hosting"
+  },
+  {
+   "key": "field_ioncs_metrics",
+   "label": "Results (before and after)",
+   "name": "cs_metrics",
+   "type": "repeater",
+   "instructions": "One row per measurement. Shown as a comparison table. Turn on \u201cShow at the top\u201d for the 3 or 4 headline results.",
+   "layout": "table",
+   "button_label": "Add result",
+   "min": 0,
+   "max": 0,
+   "sub_fields": [
+    {
+     "key": "field_ioncs_m_label",
+     "label": "Measurement",
+     "name": "metric",
+     "type": "text",
+     "instructions": "",
+     "required": 1,
+     "placeholder": "Accessibility errors (automated)"
+    },
+    {
+     "key": "field_ioncs_m_before",
+     "label": "Before",
+     "name": "before",
+     "type": "text",
+     "instructions": "",
+     "required": 1,
+     "placeholder": "214"
+    },
+    {
+     "key": "field_ioncs_m_after",
+     "label": "After",
+     "name": "after",
+     "type": "text",
+     "instructions": "",
+     "required": 1,
+     "placeholder": "0"
+    },
+    {
+     "key": "field_ioncs_m_top",
+     "label": "Show at the top",
+     "name": "highlight",
+     "type": "true_false",
+     "ui": 1,
+     "default_value": 0
+    }
+   ]
+  },
+  {
+   "key": "field_ioncs_measured",
+   "label": "How results were measured",
+   "name": "cs_measured",
+   "type": "textarea",
+   "rows": 3,
+   "instructions": "Tools, pages tested and dates, e.g. \u201caxe 4.10 and IBM Equal Access on 12 pages, Nov 2026, plus manual testing with NVDA and JAWS.\u201d",
+   "new_lines": "br"
+  },
+  {
+   "key": "field_ioncs_sections",
+   "label": "Comparisons",
+   "name": "cs_sections",
+   "type": "repeater",
+   "instructions": "One section per topic: homepage, accessibility, plugins, performance\u2026 Each shows Before and After side by side.",
+   "layout": "row",
+   "button_label": "Add comparison",
+   "collapsed": "field_ioncs_s_title",
+   "sub_fields": [
+    {
+     "key": "field_ioncs_s_title",
+     "label": "Topic",
+     "name": "title",
+     "type": "text",
+     "instructions": "",
+     "required": 1,
+     "placeholder": "Homepage"
+    },
+    {
+     "key": "field_ioncs_s_bimg",
+     "label": "Before image",
+     "name": "before_image",
+     "type": "image",
+     "instructions": "Exactly 1280 \u00d7 800 pixels. Optional.",
+     "required": 0,
+     "return_format": "id",
+     "library": "all",
+     "min_width": 1280,
+     "min_height": 800,
+     "max_width": 1280,
+     "max_height": 800,
+     "mime_types": "jpg,jpeg,png,webp",
+     "preview_size": "medium"
+    },
+    {
+     "key": "field_ioncs_s_btext",
+     "label": "Before",
+     "name": "before_text",
+     "type": "wysiwyg",
+     "instructions": "",
+     "tabs": "all",
+     "toolbar": "basic",
+     "media_upload": 0,
+     "delay": 0
+    },
+    {
+     "key": "field_ioncs_s_aimg",
+     "label": "After image",
+     "name": "after_image",
+     "type": "image",
+     "instructions": "Exactly 1280 \u00d7 800 pixels. Optional.",
+     "required": 0,
+     "return_format": "id",
+     "library": "all",
+     "min_width": 1280,
+     "min_height": 800,
+     "max_width": 1280,
+     "max_height": 800,
+     "mime_types": "jpg,jpeg,png,webp",
+     "preview_size": "medium"
+    },
+    {
+     "key": "field_ioncs_s_atext",
+     "label": "After",
+     "name": "after_text",
+     "type": "wysiwyg",
+     "instructions": "",
+     "tabs": "all",
+     "toolbar": "basic",
+     "media_upload": 0,
+     "delay": 0
+    }
+   ]
+  }
+ ],
+ "location": [
+  [
+   {
+    "param": "post_type",
+    "operator": "==",
+    "value": "case_study"
+   }
+  ]
+ ],
+ "menu_order": 0,
+ "position": "normal",
+ "style": "default",
+ "label_placement": "top",
+ "instruction_placement": "label",
+ "hide_on_screen": "",
+ "active": true,
+ "description": "Before/after case study. Local JSON: inc/case-studies/.",
+ "show_in_rest": 0,
+ "modified": 1765756800
+}
