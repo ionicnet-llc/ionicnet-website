@@ -5,9 +5,9 @@
 ?>
 <?php get_header(); ?>
 <div class="postarea">
- <div class="container">
-  <div class="row">
-   <div class="col-12">
+ <div class="ion-container">
+  <div class="ion-row">
+   <div class="ion-col-12">
     <h1 class="page-title">
      <?php the_title(); ?>
     </h1>
@@ -20,7 +20,7 @@
   
   <div class="guides">
    
-   <div class="row gx-md-5">
+   <div class="ion-row ion-gx-md-5">
   <?php
   $guide_query = new WP_Query(array(
     'post_type' => 'guide',
@@ -31,14 +31,14 @@
   if ($guide_query->have_posts()) :
     while ($guide_query->have_posts()) : $guide_query->the_post();
   ?>
-    <div class="col-md-4 mb-4">
-      <a class="guide-wrap d-block h-100 text-decoration-none" href="<?php the_permalink(); ?>">
+    <div class="ion-col-md-4 ion-mb-3">
+      <a class="guide-wrap ion-d-block ion-h-100 text-decoration-none" href="<?php the_permalink(); ?>">
         <?php if (has_post_thumbnail()) : ?>
-          <div class="mb-3">
-            <?php the_post_thumbnail('medium_large', array('class' => 'img-fluid rounded')); ?>
+          <div class="ion-mb-2">
+            <?php the_post_thumbnail('medium_large', array('class' => 'rounded')); ?>
           </div>
         <?php endif; ?>
-        <h2 class="h3 mb-2"><?php the_title(); ?></h2>
+        <h2 class="h3 ion-mb-1"><?php the_title(); ?></h2>
         <p class="text-muted"><?php echo wp_trim_words(get_the_excerpt(), 25, '...'); ?></p>
       </a>
     </div>

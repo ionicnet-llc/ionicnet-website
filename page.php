@@ -1,8 +1,8 @@
 <?php get_header(); ?>
 <div class="postarea">
- <div class="container">
-  <div class="row">
-   <div class="col-12">
+ <div class="ion-container">
+  <div class="ion-row">
+   <div class="ion-col-12">
     <h1 class="page-title">
      <?php the_title(); ?>
     </h1>
@@ -14,20 +14,20 @@
   </div>
 
   <?php if(have_rows('services')): ?>
-  <div class="home-services m-0 p-0" style="background:none">
+  <div class="home-services ion-m-0 ion-p-0" style="background:none">
 
-    <div class="row">
+    <div class="ion-row">
      <?php while(have_rows('services')): the_row(); ?>
-     <div class="col-md-6 mb-5">
+     <div class="ion-col-md-6 ion-mb-5">
       <?php if( get_sub_field('page_link')): ?>
       <a class="hvr-float" href="<?php echo (get_sub_field('page_link'));?>">
       <?php endif; ?>
-      <div class="home-single-service p-5 h-100" >
-       <div class="row align-items-center mb-3">
-        <div class="col-md-9">
-         <h2 class="h3 mb-0"><?php echo acf_esc_html(get_sub_field('title'));?></h2>
+      <div class="home-single-service ion-p-5 ion-h-100" >
+       <div class="ion-row ion-align-items-center ion-mb-2">
+        <div class="ion-col-md-9">
+         <h2 class="h3 ion-mb-0"><?php echo acf_esc_html(get_sub_field('title'));?></h2>
         </div>
-        <div class="col-md-3 text-end">
+        <div class="ion-col-md-3 ion-text-end">
          <?php if( get_sub_field('service_icon')): ?>
          <span class="service-icon"> <img src="<?php echo get_sub_field('service_icon'); ?>" alt=""> </span>
          <?php endif; ?>
@@ -45,9 +45,9 @@
    </div>
 
   <?php endif; ?>
-    <div class="row gx-lg-5">
-   <div class="col-md-6"> <?php echo acf_esc_html(get_field('thalita'));?> </div>
-   <div class="col-md-6"> <?php echo acf_esc_html(get_field('harrison'));?> </div>
+    <div class="ion-row ion-gx-lg-5">
+   <div class="ion-col-md-6"> <?php echo acf_esc_html(get_field('thalita'));?> </div>
+   <div class="ion-col-md-6"> <?php echo acf_esc_html(get_field('harrison'));?> </div>
   </div>
  </div>
 </div>

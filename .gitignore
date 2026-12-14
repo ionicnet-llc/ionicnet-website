@@ -3,3 +3,6 @@
 node_modules/
 .idea/
 .vscode/
+# Built on the server by inc/js-bundle
+assets/css/production.css
+assets/js/production.js

@@ -1,9 +1,9 @@
 <?php get_header(); ?>
 
-<div class="p-5">
-  <div class="container">
-    <div class="row">
-      <div class="col-12">
+<div class="ion-p-5">
+  <div class="ion-container">
+    <div class="ion-row">
+      <div class="ion-col-12">
         <h1>
           <?php 
             if (is_category()) {
@@ -30,30 +30,30 @@
   </div>
 
   <div class="postarea blog">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-9">
-          <div class="blogpost pe-md-5">
+    <div class="ion-container">
+      <div class="ion-row">
+        <div class="ion-col-md-9">
+          <div class="blogpost ion-pe-md-5">
 
             <?php if (have_posts()) : ?>
               <?php while (have_posts()) : the_post(); ?>
-                <article id="post-<?php the_ID(); ?>" <?php post_class('mb-5'); ?>>
+                <article id="post-<?php the_ID(); ?>" <?php post_class('ion-mb-5'); ?>>
                   <h2>
                     <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
                   </h2>
-                  <div class="entry-meta mb-2 text-muted">
+                  <div class="entry-meta ion-mb-1 text-muted">
                     Posted on <?php echo get_the_date(); ?> by <?php the_author(); ?>
                   </div>
                   <div class="entry-summary">
                     <?php the_excerpt(); ?>
                   </div>
-                  <a class="btn btn-outline-primary mt-2" href="<?php the_permalink(); ?>">
+                  <a class="ion-btn ion-btn-primary ion-mt-1" href="<?php the_permalink(); ?>">
                     Read more
                   </a>
                 </article>
               <?php endwhile; ?>
 
-              <div class="pagination mt-4">
+              <div class="pagination ion-mt-3">
                 <?php the_posts_pagination( [ 'mid_size' => 2, 'prev_text' => __( '« Prev', 'ionicnet' ), 'next_text' => __( 'Next »', 'ionicnet' ) ] ); ?>
               </div>
             <?php else : ?>
@@ -63,7 +63,7 @@
           </div>
         </div>
 
-        <div class="col-md-3">
+        <div class="ion-col-md-3">
           <?php if (is_active_sidebar('sidebar-widgets')) : ?>
             <?php dynamic_sidebar('sidebar-widgets'); ?>
           <?php endif; ?>

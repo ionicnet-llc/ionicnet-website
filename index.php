@@ -1,12 +1,12 @@
 <?php get_header(); ?>
 <div class="postarea">
- <div class="container">
-  <div class="row">
-   <div class="col-12">
+ <div class="ion-container">
+  <div class="ion-row">
+   <div class="ion-col-12">
     <?php if ( have_posts() ) : ?>
     <h1 class="page-title"><?php echo is_search() ? esc_html( sprintf( __( 'Search results for “%s”', 'ionicnet' ), get_search_query() ) ) : esc_html( wp_get_document_title() ); ?></h1>
     <?php while ( have_posts() ) : the_post(); ?>
-    <article <?php post_class( 'mb-5' ); ?>>
+    <article <?php post_class( 'ion-mb-5' ); ?>>
      <h2><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
      <?php the_excerpt(); ?>
     </article>

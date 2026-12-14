@@ -4,52 +4,52 @@
  */
 ?>
 <?php get_header(); ?>
-<div class="p-5 hero">
- <div class="container">
-  <div class="row align-items-center">
-   <div class="col-md-8" style="z-index: 2; position: relative">
+<div class="ion-p-5 hero">
+ <div class="ion-container">
+  <div class="ion-row ion-align-items-center">
+   <div class="ion-col-md-8" style="z-index: 2; position: relative">
     <?php if (have_posts()) : while (have_posts()) : the_post(); ?>
-    <div class="pb-5">
+    <div class="ion-pb-5">
      <?php the_content(__('Read more', 'ionicnet'));?>
     </div>
     <?php endwhile;  endif; ?>
    </div>
-   <div class="col-md-4" style="z-index: 2; position: relative"> <?php echo (get_field('hero_image'));?> </div>
+   <div class="ion-col-md-4" style="z-index: 2; position: relative"> <?php echo (get_field('hero_image'));?> </div>
   </div>
  </div>
 </div>
-<div class="container d-none">
- <div class="row">
-  <div class="col-12 text-center">
+<div class="ion-container ion-d-none">
+ <div class="ion-row">
+  <div class="ion-col-12 ion-text-center">
    <h2>Accessibility Compliance Involves More Than Just Your Website</h2>
   </div>
  </div>
 </div>
 <?php $images = get_field('logos2Disabled'); if( $images ): ?>
-<div class="container">
+<div class="ion-container">
  <div class="hero-logos">
-  <div class="row">
-   <div class="col-12 text-center pe-5 ps-5 mb-5">
+  <div class="ion-row">
+   <div class="ion-col-12 ion-text-center ion-pe-5 ion-ps-5 ion-mb-5">
     <h2><?php echo acf_esc_html(get_field('customer_section_title'));?></h2>
     <?php echo acf_esc_html(get_field('customer_section_text'));?> </div>
   </div>
-  <div class="row justify-content-center align-items-center">
+  <div class="ion-row ion-justify-content-center ion-align-items-center">
    <?php foreach( $images as $image ): ?>
-   <div class="col-6 pe-5 ps-5 pe-sm-0 pe-sm-0 col-sm-4 col-lg-2 text-center single-logo"> <img class="img-responsive" src="<?php echo esc_url($image['url']); ?>" alt="<?php echo esc_attr($image['title']); ?>"> </div>
+   <div class="ion-col-6 ion-pe-5 ion-ps-5 ion-pe-sm-0 ion-pe-sm-0 ion-col-sm-4 ion-col-lg-2 ion-text-center single-logo"> <img class="" src="<?php echo esc_url($image['url']); ?>" alt="<?php echo esc_attr($image['title']); ?>"> </div>
    <?php endforeach; ?>
   </div>
  </div>
 </div>
 <?php endif; ?>
 <?php if( have_rows('cases') ): ?>
-<div class="container">
+<div class="ion-container">
  <div class="hero-logos">
-    <div class="row">
-   <div class="col-12 text-center pe-5 ps-5 mb-5">
+    <div class="ion-row">
+   <div class="ion-col-12 ion-text-center ion-pe-5 ion-ps-5 ion-mb-5">
     <h2><?php echo acf_esc_html(get_field('customer_section_title'));?></h2>
     <?php echo acf_esc_html(get_field('customer_section_text'));?> </div>
   </div>
-  <div class="row justify-content-center align-items-center">
+  <div class="ion-row ion-justify-content-center ion-align-items-center">
 
    <?php while( have_rows('cases') ): the_row(); 
     $logo = get_sub_field('logo');
@@ -71,7 +71,7 @@
     $final_alt = $alt ? $alt : $logo_alt;
    ?>
 
-   <div class="col-6 pe-5 ps-5 pe-sm-0 pe-sm-0 col-sm-4 col-lg-2 text-center single-logo">
+   <div class="ion-col-6 ion-pe-5 ion-ps-5 ion-pe-sm-0 ion-pe-sm-0 ion-col-sm-4 ion-col-lg-2 ion-text-center single-logo">
 
     <?php if( $logo_url ): ?>
 
@@ -80,7 +80,7 @@
       <?php endif; ?>
 
         <img 
-          class="img-responsive"
+          class=""
           src="<?php echo esc_url($logo_url); ?>"
           alt="<?php echo esc_attr($final_alt); ?>"
           loading="lazy"
@@ -102,24 +102,24 @@
 <?php endif; ?>
 <?php if(have_rows('services',986)): ?>
 <div class="home-services">
- <div class="container">
-  <div class="row">
-   <div class="col-12 mb-5">
+ <div class="ion-container">
+  <div class="ion-row">
+   <div class="ion-col-12 ion-mb-5">
     <h2 class="h1"><?php echo acf_esc_html(get_field('services_section_title'));?></h2>
     <?php echo acf_esc_html(get_field('services_intro'));?> </div>
   </div>
-  <div class="row">
+  <div class="ion-row">
    <?php while(have_rows('services',986)): the_row(); ?>
-   <div class="col-md-6 mb-5">
+   <div class="ion-col-md-6 ion-mb-5">
     <?php if( get_sub_field('page_link')): ?>
     <a class="hvr-float" href="<?php echo (get_sub_field('page_link',986));?>">
     <?php endif; ?>
-    <div class="home-single-service p-5 h-100" style="background: white">
-     <div class="row align-items-center mb-3">
-      <div class="col-10 col-md-9">
-       <h2 class="h3 mb-0"><?php echo acf_esc_html(get_sub_field('title'));?></h2>
+    <div class="home-single-service ion-p-5 ion-h-100" style="background: white">
+     <div class="ion-row ion-align-items-center ion-mb-2">
+      <div class="ion-col-10 ion-col-md-9">
+       <h2 class="h3 ion-mb-0"><?php echo acf_esc_html(get_sub_field('title'));?></h2>
       </div>
-      <div class="col-2 col-md-3 text-end">
+      <div class="ion-col-2 ion-col-md-3 ion-text-end">
        <?php if( get_sub_field('service_icon')): ?>
        <span class="service-icon"> <img src="<?php echo get_sub_field('service_icon'); ?>" alt=""> </span>
        <?php endif; ?>

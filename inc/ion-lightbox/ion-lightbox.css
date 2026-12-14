@@ -1,0 +1,46 @@
+/* IonLightbox v1.1 - accessible vanilla JS lightbox. File: /inc/ion-lightbox/ion-lightbox.css (joined into production.css by inc/js-bundle) */
+html.ion-lb-open { overflow: hidden; }
+.ion-lb { position: fixed; inset: 0; width: 100%; height: 100%; max-width: 100%; max-height: 100%; margin: 0; padding: 0; border: 0; background: transparent; color: #fff; font-size: 1rem; line-height: 1.5; }
+.ion-lb[open] { display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.ion-lb::backdrop { background: rgba(0, 0, 0, 0.92); }
+.ion-lb__bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem 1rem; }
+.ion-lb__counter { margin: 0; font-size: 1rem; font-variant-numeric: tabular-nums; }
+.ion-lb__stage { display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; margin: 0; padding: 0 5rem 1rem; }
+.ion-lb__media { align-self: center; justify-self: center; max-width: 100%; max-height: 100%; }
+.ion-lb__img { width: auto; height: auto; object-fit: contain; }
+.ion-lb__video { background: #000; }
+.ion-lb__frame { width: 100%; max-width: calc((100vh - 10rem) * 16 / 9); max-width: calc((100dvh - 10rem) * 16 / 9); max-height: none; aspect-ratio: 16 / 9; background: #000; }
+.ion-lb__frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.ion-lb__status { margin: 0; font-size: 1.125rem; text-align: center; }
+.ion-lb__status a { color: #fff; text-decoration: underline; }
+.ion-lb__status a:focus-visible { outline: 3px solid #ffbf47; outline-offset: 3px; }
+.ion-lb__caption { max-width: 60rem; margin: 0 auto; padding-top: 0.75rem; font-size: 1rem; text-align: center; }
+.ion-lb__caption[hidden] { display: none; }
+.ion-lb__btn { display: inline-flex; align-items: center; justify-content: center; width: 3rem; height: 3rem; padding: 0; border: 2px solid rgba(255, 255, 255, 0.75); border-radius: 50%; background: rgba(0, 0, 0, 0.65); color: #fff; cursor: pointer; }
+.ion-lb__btn svg { width: 1.5rem; height: 1.5rem; }
+.ion-lb__btn:hover { background: #fff; color: #000; }
+.ion-lb__btn:focus-visible { outline: 3px solid #ffbf47; outline-offset: 3px; }
+.ion-lb__btn[disabled] { opacity: 0.35; cursor: not-allowed; }
+.ion-lb__btn[hidden] { display: none; }
+.ion-lb__prev, .ion-lb__next { position: absolute; top: 50%; transform: translateY(-50%); }
+.ion-lb__prev { left: 1rem; }
+.ion-lb__next { right: 1rem; }
+.ion-lb__sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+@media (max-width: 40em) {
+.ion-lb__stage { padding: 0 0.5rem 5rem; }
+.ion-lb__prev, .ion-lb__next { top: auto; bottom: 1rem; transform: none; }
+.ion-lb__prev { left: calc(50% - 3.75rem); }
+.ion-lb__next { right: calc(50% - 3.75rem); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+.ion-lb__media { animation: ion-lb-fade 0.25s ease-out; }
+}
+
+@keyframes ion-lb-fade { from { opacity: 0; } to { opacity: 1; } }
+
+@media (forced-colors: active) {
+.ion-lb__btn { border-color: ButtonText; }
+.ion-lb__btn:focus-visible, .ion-lb__status a:focus-visible { outline-color: Highlight; }
+}

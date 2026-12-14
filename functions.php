@@ -4,6 +4,9 @@ require_once get_theme_file_path( 'assets/wp-functions/cleanup.php' );
 require_once get_theme_file_path( 'assets/cpts/portfolio.php' );
 require_once get_theme_file_path( 'assets/cpts/guides.php' );
 require_once get_theme_file_path( 'assets/cpts/case-studies.php' );
+require_once get_theme_file_path( 'inc/js-bundle/js-bundle.php' );
+require_once get_theme_file_path( 'inc/fonts/fonts.php' );
+require_once get_theme_file_path( 'inc/ion-lightbox/ion-lightbox.php' );
 require_once get_theme_file_path( 'inc/ionic-seo/ionic-seo.php' );
 require_once get_theme_file_path( 'inc/image-optimizer/image-optimizer.php' );
 
@@ -16,12 +19,6 @@ function ionicnet_favicon() {
 		return;
 	}
 	printf( '<link rel="icon" type="image/svg+xml" href="%s">' . "\n", esc_url( get_theme_file_uri( 'assets/images/ionicnet-icon.svg' ) . '?ver=' . filemtime( $file ) ) );
-}
-
-/** Version string for a theme file: changes only when the file changes, so browsers can cache it. */
-function ionicnet_asset_version( string $path ): string {
-	$file = get_theme_file_path( $path );
-	return file_exists( $file ) ? (string) filemtime( $file ) : '1';
 }
 
 add_theme_support( 'title-tag' );
@@ -113,7 +110,7 @@ class Custom_Aria_Walker extends Walker_Nav_Menu {
 
 		if ( $has_children ) {
 			$output .= '<button type="button" class="menu-trigger" aria-expanded="false">';
-			$output .= '<span class="visually-hidden">' . esc_html( sprintf( __( '%s submenu', 'ionicnet' ), wp_strip_all_tags( $title ) ) ) . '</span>';
+			$output .= '<span class="ion-sr-only">' . esc_html( sprintf( __( '%s submenu', 'ionicnet' ), wp_strip_all_tags( $title ) ) ) . '</span>';
 			$output .= '<i class="arrow" aria-hidden="true"></i>';
 			$output .= '</button>';
 			$output .= '</div>';

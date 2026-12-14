@@ -1,8 +1,8 @@
 <?php get_header(); ?>
-<div class="p-5">
-<div class="container">
- <div class="row">
-  <div class="col-12">
+<div class="ion-p-5">
+<div class="ion-container">
+ <div class="ion-row">
+  <div class="ion-col-12">
    <h1>
     <?php the_title(); ?>
    </h1>
@@ -10,17 +10,17 @@
  </div>
 </div>
 <div class="postarea blog">
- <div class="container">
-  <div class="row">
-   <div class="col-md-9 ">
-    <div class="blogpost pe-md-5">
+ <div class="ion-container">
+  <div class="ion-row">
+   <div class="ion-col-md-9 ">
+    <div class="blogpost ion-pe-md-5">
      <?php if (have_posts()) : while (have_posts()) : the_post(); ?>
      <?php the_content(__('Read more', 'ionicnet'));?>
      <?php edit_post_link(__('(Edit)', 'ionicnet'), '', ''); ?>
      <?php endwhile; endif; ?>
     </div>
    </div>
-   <div class="col-md-3">
+   <div class="ion-col-md-3">
   <div class="blog-sidebar">
 
     <!-- Recent Guides -->
