@@ -77,6 +77,11 @@ add_filter( 'upload_dir', function ( $dirs ) {
 	return $dirs;
 } );
 
+/* Case-study images are capped at 1290 px wide only, so full-page screenshots keep their full height (inc/image-optimizer). */
+add_filter( 'ionic_img_fit_width', function ( $fit, $path ) {
+	return $fit || str_contains( wp_normalize_path( (string) $path ), '/uploads/case-studies/' );
+}, 10, 2 );
+
 /* ---------- Styles join production.css ---------- */
 
 add_filter( 'ionic_bundle_styles', function ( $files ) {
@@ -95,12 +100,15 @@ function ionicnet_case_study_img( $image, string $class = '' ): string {
 	return wp_get_attachment_image( $id, 'full', false, array( 'class' => $class, 'loading' => 'lazy', 'decoding' => 'async' ) );
 }
 
-/** The same image, linked to the full file so it opens in IonLightbox. */
+/** The same image, linked to the full file so it opens in IonLightbox. Tall screenshots show their top part with "View the full page". */
 function ionicnet_case_study_zoom( $image, string $group, string $class = '' ): string {
 	$img = ionicnet_case_study_img( $image, $class );
 	if ( '' === $img ) {
 		return '';
 	}
-	$id = is_array( $image ) ? (int) $image['ID'] : (int) $image;
-	return '<a href="' . esc_url( (string) wp_get_attachment_url( $id ) ) . '" data-lightbox="' . esc_attr( $group ) . '">' . $img . '<span class="ion-sr-only"> (' . esc_html__( 'opens a larger view', 'ionicnet' ) . ')</span></a>';
+	$id   = is_array( $image ) ? (int) $image['ID'] : (int) $image;
+	$meta = wp_get_attachment_metadata( $id );
+	$tall = ! empty( $meta['width'] ) && ! empty( $meta['height'] ) && $meta['height'] > $meta['width'] * 1.3;
+	$text = $tall ? '<span class="cs-shot-more">' . esc_html__( 'View the full page', 'ionicnet' ) . '</span>' : '<span class="ion-sr-only"> (' . esc_html__( 'opens a larger view', 'ionicnet' ) . ')</span>';
+	return '<a href="' . esc_url( (string) wp_get_attachment_url( $id ) ) . '" data-lightbox="' . esc_attr( $group ) . '" class="cs-shot-link' . ( $tall ? ' is-tall' : '' ) . '">' . $img . $text . '</a>';
 }

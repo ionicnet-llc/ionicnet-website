@@ -21,6 +21,10 @@
 .case-study .cs-after .cs-tag { background: #fde6ee; color: #8a0646; }
 .case-study .cs-side a[data-lightbox] { display: block; margin-bottom: 2rem; border-radius: 1rem; overflow: hidden; box-shadow: 0 .4rem 2rem rgba(0,0,0,.12); }
 .case-study .cs-shot { display: block; width: 100%; height: auto; }
+.case-study .cs-shot-link.is-tall { position: relative; max-height: 64rem; }
+.case-study .cs-shot-link.is-tall .cs-shot { object-fit: cover; object-position: top; }
+.case-study .cs-shot-more { position: absolute; left: 0; right: 0; bottom: 0; padding: 6rem 2rem 2rem; background: linear-gradient(rgba(255,255,255,0), #fff 70%); color: #332e37; font-weight: 700; font-size: 1.8rem; text-align: center; text-decoration: underline; }
+.case-study .cs-shot-link:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
 .case-study .cs-results { padding: 4rem 0; border-top: 1px solid #ddd; }
 .case-study .cs-table-wrap { overflow-x: auto; }
 .case-study .cs-table-wrap:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }

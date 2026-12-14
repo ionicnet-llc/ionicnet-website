@@ -55,7 +55,9 @@ function ionic_img_optimize( string $source, string $stem, array $replaceable = 
 
 	$rotated = true === $editor->maybe_exif_rotate();
 	$size    = $editor->get_size();
-	$resize  = max( $size['width'], $size['height'] ) > IONIC_IMG_MAX;
+	/* Filter 'ionic_img_fit_width': true caps only the width (tall images such as full-page screenshots keep their height). */
+	$fit_w   = (bool) apply_filters( 'ionic_img_fit_width', false, $source );
+	$resize  = $fit_w ? $size['width'] > IONIC_IMG_MAX : max( $size['width'], $size['height'] ) > IONIC_IMG_MAX;
 	$to_webp = ionic_img_webp() && 'image/webp' !== $mime;
 
 	if ( ! $resize && ! $to_webp && ! $rotated ) {
@@ -63,7 +65,7 @@ function ionic_img_optimize( string $source, string $stem, array $replaceable = 
 	}
 
 	if ( $resize ) {
-		$result = $editor->resize( IONIC_IMG_MAX, IONIC_IMG_MAX, false );
+		$result = $fit_w ? $editor->resize( IONIC_IMG_MAX, null, false ) : $editor->resize( IONIC_IMG_MAX, IONIC_IMG_MAX, false );
 		if ( is_wp_error( $result ) ) {
 			return $result;
 		}

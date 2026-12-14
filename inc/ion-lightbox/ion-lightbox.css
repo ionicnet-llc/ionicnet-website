@@ -8,6 +8,9 @@ html.ion-lb-open { overflow: hidden; }
 .ion-lb__stage { display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; margin: 0; padding: 0 5rem 1rem; }
 .ion-lb__media { align-self: center; justify-self: center; max-width: 100%; max-height: 100%; }
 .ion-lb__img { width: auto; height: auto; object-fit: contain; }
+.ion-lb__stage.is-tall { display: block; overflow-y: auto; overscroll-behavior: contain; }
+.ion-lb__stage.is-tall .ion-lb__img { display: block; width: auto; max-width: 100%; max-height: none; margin: 0 auto; }
+.ion-lb__stage.is-tall:focus-visible { outline: 3px solid #ffbf47; outline-offset: -3px; }
 .ion-lb__video { background: #000; }
 .ion-lb__frame { width: 100%; max-width: calc((100vh - 10rem) * 16 / 9); max-width: calc((100dvh - 10rem) * 16 / 9); max-height: none; aspect-ratio: 16 / 9; background: #000; }
 .ion-lb__frame iframe { display: block; width: 100%; height: 100%; border: 0; }

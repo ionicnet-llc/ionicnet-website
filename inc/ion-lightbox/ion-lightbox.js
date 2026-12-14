@@ -1,6 +1,7 @@
 /*!
  * IonLightbox v1.1 - accessible, dependency-free lightbox (images + video)
  * IonicNet LLC
+ * 1.2 (ionicnetllc): tall images (height > 1.3 x width, e.g. full-page screenshots) show at readable width and the stage scrolls.
  * File: /inc/ion-lightbox/ion-lightbox.js (joined into production.js by inc/js-bundle)
  *
  * Automatic (Classic Editor):
@@ -264,6 +265,13 @@
 		img.alt = item.alt;
 		img.decoding = 'async';
 		img.addEventListener('error', () => { if (media === img) swap(statusEl(L.error, item)); });
+		// Tall images (full-page screenshots): show at readable width and let the stage scroll.
+		img.addEventListener('load', () => {
+			if (media !== img) return;
+			const tall = img.naturalHeight > img.naturalWidth * 1.3;
+			stage.classList.toggle('is-tall', tall);
+			if (tall) { stage.tabIndex = 0; stage.setAttribute('aria-label', L.scroll || 'Scroll to see the whole image'); stage.scrollTop = 0; }
+		});
 		img.src = item.href;
 		return img;
 	}
@@ -274,6 +282,9 @@
 			media.remove();
 		}
 		media = el;
+		stage.classList.remove('is-tall');
+		stage.removeAttribute('tabindex');
+		stage.removeAttribute('aria-label');
 		if (el) stage.insertBefore(el, caption);
 	}
 
