@@ -34,7 +34,7 @@
         </div>
        </div>
        <?php echo acf_esc_html(get_sub_field('text'));?>
-       <div class="icon-circle2"><i class="fa-solid fa-arrow-up-right-from-square"></i> </div>
+       <div class="icon-circle2"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> </div>
       </div>
       <?php if( get_sub_field('page_link')): ?>
       </a>

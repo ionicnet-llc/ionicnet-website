@@ -25,12 +25,12 @@
     </div>
    </div>
    <div class="col-md-2 text-center mt-md-5">
-    <div class="col-12 text-center mb-5"> <a href="https://www.dhs.gov/trusted-tester" target="_blank"><img class="badges " src="https://ionicnet.com/wp-content/themes/ionicnet-v2/assets/images/TT-Badge.png?ver=1a" alt="Section 508 Trusted tester"></a> </div>
-    <div class="col-12 text-center mb-5"> <a target="_blank" href="https://www.credly.com/earner/earned/badge/bbc65f68-d5b7-44a1-b48c-65d76dc48e63"><img class="badges" src="https://ionicnet.com/wp-content/themes/ionicnet-v2/assets/images/im2.svg?ver=1a" alt="IAAP Certified in Accessibility Core Competencies"></a></div>
-    <div class="col-12 text-center mb-5"><a target="_blank" href="https://support.freedomscientific.com/Services/TrainingAndCertification/JAWSCertifiedIndividuals?#:~:text=Ortega%2C%20Thalita"> <img class="badges " src="https://ionicnet.com/wp-content/themes/ionicnet-v2/assets/images/jcl.svg?ver=1a" alt="JAWS Certified, 2026"></a> </div>
-     <div class="col-12 text-center mb-5"><a target="_blank" href="https://certification.nvaccess.org/?query=ionicnet&country=&submit=Search"> <img class="badges " src="https://ionicnet.com/wp-content/uploads/2026/11/NVDA-Certified-Expert-2025.png" alt="NVDA Certified, 2025"></a> </div>
-    <div class="col-12 text-center mb-5"> <img class="badges" src="https://ionicnet.com/wp-content/themes/ionicnet-v2/assets/images/SBE-NJ.svg?ver=1a" alt="SBE NJ"> </div>
-    <div class="col-12 text-center"> <img class="badges" src="https://ionicnet.com/wp-content/themes/ionicnet-v2/assets/images/im3.svg?ver=1a" alt="ALA Associate Member"> </div>
+    <div class="col-12 text-center mb-5"> <a href="https://www.dhs.gov/trusted-tester" target="_blank" rel="noopener"><img class="badges " src="<?php echo esc_url( get_theme_file_uri() ); ?>/assets/images/TT-Badge.png?ver=1a" alt="Section 508 Trusted tester"><span class="visually-hidden"> (opens in a new tab)</span></a> </div>
+    <div class="col-12 text-center mb-5"> <a target="_blank" rel="noopener" href="https://www.credly.com/earner/earned/badge/bbc65f68-d5b7-44a1-b48c-65d76dc48e63"><img class="badges" src="<?php echo esc_url( get_theme_file_uri() ); ?>/assets/images/im2.svg?ver=1a" alt="IAAP Certified in Accessibility Core Competencies"><span class="visually-hidden"> (opens in a new tab)</span></a></div>
+    <div class="col-12 text-center mb-5"><a target="_blank" rel="noopener" href="https://support.freedomscientific.com/Services/TrainingAndCertification/JAWSCertifiedIndividuals?#:~:text=Ortega%2C%20Thalita"> <img class="badges " src="<?php echo esc_url( get_theme_file_uri() ); ?>/assets/images/jcl.svg?ver=1a" alt="JAWS Certified, 2026"><span class="visually-hidden"> (opens in a new tab)</span></a> </div>
+     <div class="col-12 text-center mb-5"><a target="_blank" rel="noopener" href="https://certification.nvaccess.org/?query=ionicnet&country=&submit=Search"> <img class="badges " src="https://ionicnet.com/wp-content/uploads/2026/11/NVDA-Certified-Expert-2025.png" alt="NVDA Certified, 2025"><span class="visually-hidden"> (opens in a new tab)</span></a> </div>
+    <div class="col-12 text-center mb-5"> <img class="badges" src="<?php echo esc_url( get_theme_file_uri() ); ?>/assets/images/SBE-NJ.svg?ver=1a" alt="SBE NJ"> </div>
+    <div class="col-12 text-center"> <img class="badges" src="<?php echo esc_url( get_theme_file_uri() ); ?>/assets/images/im3.svg?ver=1a" alt="ALA Associate Member"> </div>
     <div class="row d-none">
      <div class="col-md-4"></div>
      <div class="col-md-4"></div>
