@@ -66,6 +66,12 @@ while ( have_posts() ) :
      <?php echo wp_kses_post( (string) ( $s['after_text'] ?? '' ) ); ?>
     </div>
    </div>
+   <?php if ( ! empty( $s['why_text'] ) ) : ?>
+   <div class="cs-why">
+    <?php if ( ! empty( $s['why_title'] ) ) : ?><h3><?php echo esc_html( $s['why_title'] ); ?></h3><?php endif; ?>
+    <?php echo wp_kses_post( (string) $s['why_text'] ); ?>
+   </div>
+   <?php endif; ?>
   </section>
   <?php endforeach; ?>
 

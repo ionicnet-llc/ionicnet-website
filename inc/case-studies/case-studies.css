@@ -1,4 +1,4 @@
-/* IonicNet Case Studies | inc/case-studies/case-studies.css | 1.0 (12/14/26) | joined into production.css by inc/js-bundle */
+/* IonicNet Case Studies | inc/case-studies/case-studies.css | 1.1 (12/15/26) | joined into production.css by inc/js-bundle */
 .case-study .cs-summary { margin-bottom: 4rem; }
 .case-study .cs-facts { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin: 0 0 2.5rem; padding: 0; }
 .case-study .cs-facts dt { font-weight: 700; font-size: 1.6rem; color: #595959; text-transform: uppercase; letter-spacing: .05em; }
@@ -34,4 +34,10 @@
 .case-study .cs-table tbody th { font-weight: 600; }
 .case-study .cs-table td:last-child { color: #8a0646; font-weight: 700; }
 .case-study .cs-measured { margin-top: 2rem; color: #444; font-size: 1.6rem; }
+.case-study .cs-sc { display: block; margin-top: .4em; font-size: 1.6rem; color: #595959; }
+.case-study .cs-why { margin-top: 3rem; padding: 3rem 3.2rem; background: #f6f6f7; border-radius: 1.2rem; }
+.case-study .cs-why h3 { margin-bottom: 1.5rem; }
+.case-study .cs-why h4 { font-size: 2rem; margin: 2.5rem 0 1rem; }
+.case-study .cs-why > :last-child { margin-bottom: 0; }
+.case-study .cs-why a, .case-study .cs-side p a, .case-study .cs-side li a, .case-study .cs-measured a { text-decoration: underline; }
 @media (min-width: 768px) { .case-study .cs-side { margin-bottom: 0; } }
