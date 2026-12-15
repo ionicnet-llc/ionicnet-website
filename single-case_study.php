@@ -58,12 +58,12 @@ while ( have_posts() ) :
    <div class="ion-row ion-gx-5">
     <div class="ion-col-md-6 cs-side cs-before">
      <h3><span class="cs-tag">Before</span><span class="ion-sr-only">: <?php echo esc_html( $title ); ?></span></h3>
-     <?php echo ionicnet_case_study_zoom( $s['before_image'] ?? 0, $group, 'cs-shot' ); ?>
+     <?php echo ionicnet_case_study_zoom( $s['before_image'] ?? 0, $group, 'cs-shot', $s['after_image'] ?? 0 ); ?>
      <?php echo wp_kses_post( (string) ( $s['before_text'] ?? '' ) ); ?>
     </div>
     <div class="ion-col-md-6 cs-side cs-after">
      <h3><span class="cs-tag">After</span><span class="ion-sr-only">: <?php echo esc_html( $title ); ?></span></h3>
-     <?php echo ionicnet_case_study_zoom( $s['after_image'] ?? 0, $group, 'cs-shot' ); ?>
+     <?php echo ionicnet_case_study_zoom( $s['after_image'] ?? 0, $group, 'cs-shot', $s['before_image'] ?? 0 ); ?>
      <?php echo wp_kses_post( (string) ( $s['after_text'] ?? '' ) ); ?>
     </div>
    </div>

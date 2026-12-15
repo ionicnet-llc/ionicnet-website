@@ -2,7 +2,7 @@
 /**
  * Case Studies
  * File: /inc/case-studies/case-studies.php
- * Version: 2.1
+ * Version: 2.2
  * Date: 12/15/26
  *
  * Custom post type for before / after case studies: archive-case_study.php lists them as cards at /case-studies/,
@@ -119,15 +119,38 @@ function ionicnet_case_study_img( $image, string $class = '' ): string {
 	return wp_get_attachment_image( $id, 'full', false, array( 'class' => $class, 'loading' => 'lazy', 'decoding' => 'async' ) );
 }
 
-/** The same image, linked to the full file so it opens in IonLightbox. Tall screenshots show their top part with "View the full page". */
-function ionicnet_case_study_zoom( $image, string $group, string $class = '' ): string {
+/** Width and height of an ACF image array (or ID); [0, 0] when unknown. */
+function ionicnet_case_study_size( $image ): array {
+	$id   = is_array( $image ) ? (int) ( $image['ID'] ?? 0 ) : (int) $image;
+	$meta = $id ? wp_get_attachment_metadata( $id ) : false;
+	return array( (int) ( $meta['width'] ?? 0 ), (int) ( $meta['height'] ?? 0 ) );
+}
+
+/** True for a screenshot more than 1.3 times as tall as it is wide (a full page). */
+function ionicnet_case_study_is_tall( $image ): bool {
+	[ $w, $h ] = ionicnet_case_study_size( $image );
+	return $w && $h > $w * 1.3;
+}
+
+/**
+ * The same image, linked to the full file so it opens in IonLightbox. Tall screenshots show their top part with "View the full page".
+ * $match: the other side's image. When this side is tall and the other is not, the top part is cut to the other image's
+ * proportions, so the Before and After screenshots line up.
+ */
+function ionicnet_case_study_zoom( $image, string $group, string $class = '', $match = 0 ): string {
 	$img = ionicnet_case_study_img( $image, $class );
 	if ( '' === $img ) {
 		return '';
 	}
-	$id   = is_array( $image ) ? (int) $image['ID'] : (int) $image;
-	$meta = wp_get_attachment_metadata( $id );
-	$tall = ! empty( $meta['width'] ) && ! empty( $meta['height'] ) && $meta['height'] > $meta['width'] * 1.3;
+	$id    = is_array( $image ) ? (int) $image['ID'] : (int) $image;
+	$tall  = ionicnet_case_study_is_tall( $image );
+	$style = '';
+	if ( $tall && $match && ! ionicnet_case_study_is_tall( $match ) ) {
+		[ $mw, $mh ] = ionicnet_case_study_size( $match );
+		if ( $mw && $mh ) {
+			$style = ' style="--cs-ratio:' . $mw . '/' . $mh . '"';
+		}
+	}
 	$text = $tall ? '<span class="cs-shot-more">' . esc_html__( 'View the full page', 'ionicnet' ) . '</span>' : '<span class="ion-sr-only"> (' . esc_html__( 'opens a larger view', 'ionicnet' ) . ')</span>';
-	return '<a href="' . esc_url( (string) wp_get_attachment_url( $id ) ) . '" data-lightbox="' . esc_attr( $group ) . '" class="cs-shot-link' . ( $tall ? ' is-tall' : '' ) . '">' . $img . $text . '</a>';
+	return '<a href="' . esc_url( (string) wp_get_attachment_url( $id ) ) . '" data-lightbox="' . esc_attr( $group ) . '" class="cs-shot-link' . ( $tall ? ' is-tall' : '' ) . '"' . $style . '>' . $img . $text . '</a>';
 }
