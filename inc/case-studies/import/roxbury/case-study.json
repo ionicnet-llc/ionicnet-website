@@ -1,0 +1,190 @@
+{
+ "title": "Roxbury Public Library website redesign",
+ "content": "<p>Roxbury Public Library's old website ran on a hosted library platform that the library could not change. IonicNet rebuilt it as a custom WordPress site designed around how patrons actually look for things: fewer pages, clearer menus, real text instead of text in images, and accessibility built into every component rather than added afterwards.</p>",
+ "excerpt": "A custom WordPress rebuild: zero errors in three accessibility scanners and the W3C validator, 46 pages instead of 76, and a homepage 78% lighter.",
+ "thumbnail": "roxbury-card.webp",
+ "cs_client": "Roxbury Public Library",
+ "cs_location": "Succasunna, NJ",
+ "cs_launch": "20261201",
+ "cs_services": "Website redesign, accessibility, content restructuring, hosting",
+ "cs_metrics": [
+  {
+   "metric": "Accessibility violations (IBM Equal Access)",
+   "before": "220",
+   "after": "0",
+   "highlight": 1
+  },
+  {
+   "metric": "Accessibility issues (axe DevTools)",
+   "before": "101",
+   "after": "0",
+   "highlight": 1
+  },
+  {
+   "metric": "Accessibility errors (ARC Toolkit)",
+   "before": "308",
+   "after": "0",
+   "highlight": 1
+  },
+  {
+   "metric": "Color contrast errors (ARC Toolkit)",
+   "before": "205",
+   "after": "0",
+   "highlight": 0
+  },
+  {
+   "metric": "Items needing manual review (IBM Equal Access)",
+   "before": "329",
+   "after": "90",
+   "highlight": 0
+  },
+  {
+   "metric": "Elements with no detected issues (IBM Equal Access)",
+   "before": "76%",
+   "after": "90%",
+   "highlight": 0
+  },
+  {
+   "metric": "HTML errors (W3C validator)",
+   "before": "143",
+   "after": "0",
+   "highlight": 1
+  },
+  {
+   "metric": "HTML warnings (W3C validator)",
+   "before": "63",
+   "after": "0",
+   "highlight": 0
+  },
+  {
+   "metric": "Pages",
+   "before": "76 linked from the menu",
+   "after": "46",
+   "highlight": 1
+  },
+  {
+   "metric": "Plugins",
+   "before": "Not available (hosted platform)",
+   "after": "8 (only ACF required)",
+   "highlight": 0
+  },
+  {
+   "metric": "Page size (Pingdom)",
+   "before": "17.2 MB",
+   "after": "3.8 MB",
+   "highlight": 0
+  },
+  {
+   "metric": "Requests (Pingdom)",
+   "before": "365",
+   "after": "41",
+   "highlight": 0
+  },
+  {
+   "metric": "Load time (Pingdom, Washington DC)",
+   "before": "2.48 s",
+   "after": "624 ms",
+   "highlight": 0
+  },
+  {
+   "metric": "Performance grade (Pingdom)",
+   "before": "D (62)",
+   "after": "A (93)",
+   "highlight": 1
+  }
+ ],
+ "cs_measured": "Homepage of roxburylibrary.org, scanned Dec 10, 2026 (old site) and Dec 14, 2026 (new site) with IBM Equal Access Accessibility Checker, axe DevTools (axe-core 4.13) and ARC Toolkit 5.7.12; code with the W3C Nu HTML Checker; performance with Pingdom from Washington, DC. WCAG references are to WCAG 2.1 Level AA, the standard the ADA Title II rule requires. The 90 \"needs review\" items in IBM are checks the tool asks a person to confirm, not failures, and they were reviewed manually.",
+ "cs_testing": "<p>Automated scanners catch only part of the accessibility problems on a page, so we never rely on them alone. Every page on the site goes through three rounds of testing before launch:</p><ol><li><strong>Professional manual testing.</strong> Every single page is tested by hand by a certified accessibility professional (CPACC and DHS Section 508 Trusted Tester): keyboard only, zoom to 200% and 400%, reading order, headings, link and button names, forms, color contrast and motion.</li><li><strong>Four assistive technologies.</strong> Every page is then tested with NVDA, JAWS, VoiceOver and Windows Narrator, the way people who rely on them actually use the site. We document the results so the library can see the proof <mark class=\"todo\">(how: recorded videos, a test report per page?)</mark>.</li><li><strong>Five automated scanners.</strong> Every page is scanned with axe DevTools, IBM Equal Access Accessibility Checker, ARC Toolkit, Silktide and SortSite, so no inaccessible code slips through. Each tool catches things the others miss.</li></ol><p>We are strict about it. When a scanner reports a false positive or an alert that is not a real failure, we still change the code where we can so it is no longer flagged. That leaves the library with a clean report it can show anyone who asks, and nothing for the next person to second-guess. Every page is also checked with the W3C Markup Validator.</p>",
+ "cs_sections": [
+  {
+   "title": "Homepage",
+   "before_image": "roxbury-before-full-page.webp",
+   "after_image": "roxbury-after-full-page.webp",
+   "before_text": "<p>A homepage that relied on designed images to communicate. Hours, services and events were text inside pictures, which screen readers cannot read, search engines cannot index, and phones and zoom turn blurry or too small. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html\" class=\"cs-wcag\">WCAG 1.4.5 Images of Text (Level AA)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html\" class=\"cs-wcag\">WCAG 1.1.1 Non-text Content (Level A)</a>.</span> The page weighed 17.2 MB and made 365 requests.</p>",
+   "after_text": "<p>Real text everywhere: library hours in the header, upcoming programs as a list, services and resources as labeled cards. Photos support the text instead of carrying it. The page reads the same with a screen reader, zoomed to 200%, or on a phone. <span class=\"cs-sc\">Meets <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html\" class=\"cs-wcag\">WCAG 1.4.5 Images of Text (Level AA)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html\" class=\"cs-wcag\">WCAG 1.1.1 Non-text Content (Level A)</a>.</span></p>",
+   "why_title": "",
+   "why_text": ""
+  },
+  {
+   "title": "Navigation",
+   "before_image": "",
+   "after_image": "",
+   "before_text": "<ul><li>91 links in the main menu, 10 of them leading to other websites.</li><li>Five pages linked twice under different names, for example \"Arts Fest\" and \"Tiny Art\".</li><li>A link labeled \"November Events\" still in the menu in December, and a \"New Events Calendar\" link pointing to a developer's test address.</li><li>Menu sections opened on mouse hover through links that went nowhere (\"#\"). <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html\" class=\"cs-wcag\">WCAG 2.1.1 Keyboard (Level A)</a>.</span></li><li>The mobile menu \"button\" was not a real button and only responded to the keyboard in some cases. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html\" class=\"cs-wcag\">WCAG 4.1.2 Name, Role, Value (Level A)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html\" class=\"cs-wcag\">WCAG 2.1.1 Keyboard (Level A)</a>.</span></li><li>Six placeholder labels (\"first column (hidden-title)\") were read aloud by screen readers. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels.html\" class=\"cs-wcag\">WCAG 2.4.6 Headings and Labels (Level AA)</a>.</span></li><li>27 lists were nested incorrectly, so screen readers announced the wrong number of items. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html\" class=\"cs-wcag\">WCAG 1.3.1 Info and Relationships (Level A)</a>.</span></li></ul>",
+   "after_text": "<p>Seven plainly named sections: Borrow, Events &amp; Clubs, Resources, Using Your Library, Kids, Teens and Library Info. Each opens with a real button that tells screen readers whether it is open or closed, and works the same with mouse, keyboard and touch. <span class=\"cs-sc\">Meets <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html\" class=\"cs-wcag\">WCAG 2.1.1 Keyboard (Level A)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html\" class=\"cs-wcag\">WCAG 4.1.2 Name, Role, Value (Level A)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html\" class=\"cs-wcag\">WCAG 1.3.1 Info and Relationships (Level A)</a>.</span> <mark class=\"todo\">Check: every page appears once, under the name patrons would look for.</mark></p>",
+   "why_title": "",
+   "why_text": ""
+  },
+  {
+   "title": "Fewer pages, easier to find",
+   "before_image": "",
+   "after_image": "",
+   "before_text": "<p>Information was spread across 76 menu pages, many with only a paragraph or two. Patrons had to guess which page held the answer, and staff had more pages to keep current.</p>",
+   "after_text": "<p>46 pages. Related topics are grouped on one page with accessible accordions and tabs, for example <mark class=\"todo\">name 2 or 3 real pages, e.g. library cards, borrowing and fees on one page</mark>. Patrons find answers in one place (findability) and see related services they did not know to look for (discoverability). A screen reader announces each section and whether it is open, so nothing is hidden from anyone.</p>",
+   "why_title": "Why we group content with accordions and tabs",
+   "why_text": "<p>Library websites tend to grow one page at a time: a page for each card type, each fee, each room, each policy. Every new page adds a menu item, and patrons end up guessing which one holds the answer. We group each topic on one page and organize it with accordions (sections that open and close) and tabs, so the page works like a short table of contents.</p><h4>Easier to find (findability)</h4><ul><li>A shorter menu: 46 pages instead of 76 means fewer items to scan and fewer wrong guesses.</li><li>Each menu item leads to a complete answer, not one piece of it.</li><li>The section headings show everything the page covers at a glance, before reading any of it.</li><li>Site search lands on one page that has the whole topic, instead of a list of small pages with similar titles.</li></ul><h4>Easier to discover (discoverability)</h4><p>When patrons open a page for one thing, they see headings for the related things beside it. Someone checking late fees also sees that the library lends museum passes or offers a card for out-of-town residents. On separate pages they would never have known to look.</p><h4>Better for people using assistive technology</h4><ul><li>Every new page starts over. A screen reader or keyboard user has to move past the header, menu and search again before reaching the content. One page per topic means fewer page loads and less of that repeated work.</li><li>A screen reader announces each section as a button with its heading and whether it is expanded or collapsed, so people hear the list of topics first and open only what they need.</li><li>People using screen magnification have less to pan across, and people with cognitive or attention disabilities see a short, organized page instead of a wall of text.</li><li>Voice control users can open a section by saying its name, because each one is a real button with a visible label.</li></ul><h4>How we build them</h4><p>We follow the W3C <a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/accordion/\">accordion</a> and <a href=\"https://www.w3.org/WAI/ARIA/apg/patterns/tabs/\">tabs</a> patterns. Each accordion heading contains a real button that reports whether it is open, works with Enter and Space, and shows a visible focus outline. More than one section can be open at a time. Tabs move with the arrow keys and announce how many there are. The content is part of the page itself, so search engines index it. <mark class=\"todo\">Check: multiple sections open at once, arrow keys on tabs, and whether closed sections are found by the browser's Find (Ctrl+F) and printed.</mark> <span class=\"cs-sc\">Meets <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html\" class=\"cs-wcag\">WCAG 4.1.2 Name, Role, Value (Level A)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html\" class=\"cs-wcag\">WCAG 2.1.1 Keyboard (Level A)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html\" class=\"cs-wcag\">WCAG 1.3.1 Info and Relationships (Level A)</a>.</span></p>"
+  },
+  {
+   "title": "Featured slider",
+   "before_image": "roxbury-before-homepage.webp",
+   "after_image": "roxbury-after-homepage.webp",
+   "before_text": "<p>A rotating carousel of designed banners with the text baked into the pictures. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html\" class=\"cs-wcag\">WCAG 1.4.5 Images of Text (Level AA)</a>.</span> 41 images had no text alternative (ARC Toolkit). <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html\" class=\"cs-wcag\">WCAG 1.1.1 Non-text Content (Level A)</a>.</span> <mark class=\"todo\">Check: the carousel moved on its own without a pause control.</mark> <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html\" class=\"cs-wcag\">WCAG 2.2.2 Pause, Stop, Hide (Level A)</a>.</span></p>",
+   "after_text": "<p>A text slider: titles, details and buttons are real text with a photo beside them. Visitors can pause it and move with Previous/Next or the numbered buttons, and only the visible slide is read. <span class=\"cs-sc\">Meets <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html\" class=\"cs-wcag\">WCAG 2.2.2 Pause, Stop, Hide (Level A)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html\" class=\"cs-wcag\">WCAG 1.4.5 Images of Text (Level AA)</a>.</span> Tested with four screen readers: NVDA, JAWS, VoiceOver and Windows Narrator</p>",
+   "why_title": "Why a text slider",
+   "why_text": "<p>Most library homepages rotate designed banners: a graphic made in Canva or Photoshop with the event details typed into the picture. They look good to people who can see them, but the words in the picture are not really there.</p><h4>Why we don't build image sliders</h4><p>Image sliders are very hard to make meet WCAG, and we have yet to see one without a violation. Every slide has to pass at three stages, and something almost always breaks:</p><ul><li><strong>Design.</strong> Each graphic has to be accessible before it is uploaded. Text placed over photos or bright backgrounds often fails contrast, and every new banner is a new chance to fail. <span class=\"cs-sc\">Often fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html\" class=\"cs-wcag\">WCAG 1.4.3 Contrast (Minimum) (Level AA)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html\" class=\"cs-wcag\">WCAG 1.4.5 Images of Text (Level AA)</a>.</span></li><li><strong>Content.</strong> Every word in the picture (title, date, time, place, details) has to be typed into its alt text, so people using screen readers get the same information as everyone else. ADA Title II requires communication with people with disabilities to be as effective as with others. In practice the alt text is missing, shortened to \"event banner\" or out of date. <span class=\"cs-sc\">Often fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html\" class=\"cs-wcag\">WCAG 1.1.1 Non-text Content (Level A)</a>.</span></li><li><strong>Code.</strong> Slider plugins and scripts come with their own problems:<ul><li>Misused ARIA, or slides and buttons with two or more different accessible names. <span class=\"cs-sc\">Often fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html\" class=\"cs-wcag\">WCAG 4.1.2 Name, Role, Value (Level A)</a>.</span></li><li>No pause button. <span class=\"cs-sc\">Often fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html\" class=\"cs-wcag\">WCAG 2.2.2 Pause, Stop, Hide (Level A)</a>.</span></li><li>Arrows and dots too small to tap, and too faint to see. <span class=\"cs-sc\">Often fails <a href=\"https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html\" class=\"cs-wcag\">WCAG 2.5.8 Target Size (Minimum) (Level AA, WCAG 2.2)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html\" class=\"cs-wcag\">WCAG 1.4.11 Non-text Contrast (Level AA)</a>.</span></li><li>Keyboard focus skips the slide or lands on slides that are hidden, and choosing a slide does not take keyboard and screen reader users to it. <span class=\"cs-sc\">Often fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/focus-order.html\" class=\"cs-wcag\">WCAG 2.4.3 Focus Order (Level A)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html\" class=\"cs-wcag\">WCAG 2.1.1 Keyboard (Level A)</a>.</span></li><li>Controls with no visible label, or a label that does not match their accessible name, so voice control users cannot say what they see. <span class=\"cs-sc\">Often fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html\" class=\"cs-wcag\">WCAG 2.5.3 Label in Name (Level A)</a>.</span></li></ul></li></ul><p>So we replaced the banners with a slider built from real text, with a photo beside it.</p><h4>What real text does that a picture of text cannot</h4><ul><li><strong>Screen readers read it.</strong> The title, date, details and button are announced as a heading, text and a link. A banner gives a screen reader only its alt text, if it has any (41 of the old site's images had none).</li><li><strong>It can be enlarged.</strong> Text stays sharp when zoomed to 200% or 400% and rewraps on a phone. Text in a picture gets blurry and too small to read.</li><li><strong>It can be translated.</strong> The browser's translation and the site's translator can translate real text for patrons who read another language. Words inside a picture stay in English.</li><li><strong>It adapts to the reader's settings.</strong> Windows high-contrast themes, larger default fonts and reading tools change real text. They cannot change a picture.</li><li><strong>It passes contrast every time.</strong> Colors and fonts come from the site's design and were checked once. Designed banners often put text over busy photos, and every new graphic is a new chance to fail.</li><li><strong>Search engines can find it.</strong> Program names and dates in the slider are indexed. Text inside a picture is not.</li><li><strong>It is much lighter.</strong> A slide of text weighs a few kilobytes, while each banner was a large image. That is part of why the homepage dropped from 17.2 MB to 3.8 MB.</li><li><strong>Staff update it in minutes.</strong> They type a title, the details and a link, and add a photo. There is no graphic to design, no designer to wait for, and every slide matches the site.</li></ul> <p class=\"cs-sc\">Meets <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/images-of-text.html\" class=\"cs-wcag\">WCAG 1.4.5 Images of Text (Level AA)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/resize-text.html\" class=\"cs-wcag\">WCAG 1.4.4 Resize Text (Level AA)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/reflow.html\" class=\"cs-wcag\">WCAG 1.4.10 Reflow (Level AA)</a>.</p><h4>In control of the movement</h4><ul><li>A Pause button stops the rotation, and Previous, Next and numbered buttons let visitors move at their own pace.</li><li>Only the visible slide is read by screen readers.</li><li><mark class=\"todo\">Check: each slide is announced with its number, such as \"2 of 5\"; rotation stops while the mouse is over the slider or keyboard focus is inside it, and does not start for visitors who turned on \"reduce motion\" in their device settings.</mark></li></ul> <p class=\"cs-sc\">Meets <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/pause-stop-hide.html\" class=\"cs-wcag\">WCAG 2.2.2 Pause, Stop, Hide (Level A)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/keyboard.html\" class=\"cs-wcag\">WCAG 2.1.1 Keyboard (Level A)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html\" class=\"cs-wcag\">WCAG 4.1.2 Name, Role, Value (Level A)</a>.</p><h4>Why some people dislike sliders, and why we still use one</h4><p>Sliders have a reputation, and the <a href=\"https://www.w3.org/WAI/tutorials/carousels/\">W3C</a> itself notes that their content can be hard to discover: many visitors never see past the first slide. We design around that. The first slide carries the most important message, nothing lives only in the slider (every program also appears in the events list and on its own page), and visitors who want to stop the movement can. In return, the library gets one homepage space where every department can promote its programs, instead of a wall of banners competing for attention.</p>"
+  },
+  {
+   "title": "Accessibility: IBM Equal Access",
+   "before_image": "roxbury-before-ibm-equal-access.webp",
+   "after_image": "roxbury-after-ibm-equal-access.webp",
+   "before_text": "<p>220 violations, 329 items needing review and 161 recommendations; 76% of elements had no detected issues.</p>",
+   "after_text": "<p>0 violations and 0 recommendations. The 90 items flagged for review are checks the tool asks a person to confirm, such as focus visibility, and each was checked by hand.</p>",
+   "why_title": "",
+   "why_text": ""
+  },
+  {
+   "title": "Accessibility: axe DevTools",
+   "before_image": "roxbury-before-axe-devtools.webp",
+   "after_image": "roxbury-after-axe-devtools.webp",
+   "before_text": "<p>101 issues against WCAG 2.1 AA: 4 critical and 97 serious.</p><ul><li>41 images without text alternatives. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html\" class=\"cs-wcag\">WCAG 1.1.1 Non-text Content (Level A)</a>.</span></li><li>28 links with no text a screen reader could announce. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context.html\" class=\"cs-wcag\">WCAG 2.4.4 Link Purpose (In Context) (Level A)</a>, <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html\" class=\"cs-wcag\">WCAG 4.1.2 Name, Role, Value (Level A)</a>.</span></li><li>26 color contrast failures. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html\" class=\"cs-wcag\">WCAG 1.4.3 Contrast (Minimum) (Level AA)</a>.</span></li><li>2 embedded frames without a title and 2 form fields without a label. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html\" class=\"cs-wcag\">WCAG 4.1.2 Name, Role, Value (Level A)</a>.</span></li></ul>",
+   "after_text": "<p>0 issues.</p>",
+   "why_title": "",
+   "why_text": ""
+  },
+  {
+   "title": "Accessibility: ARC Toolkit",
+   "before_image": "roxbury-before-arc-toolkit.webp",
+   "after_image": "roxbury-after-arc-toolkit.webp",
+   "before_text": "<p>308 errors and 177 alerts, including:</p><ul><li>203 text contrast failures. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html\" class=\"cs-wcag\">WCAG 1.4.3 Contrast (Minimum) (Level AA)</a>.</span></li><li>41 images with no text alternative. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html\" class=\"cs-wcag\">WCAG 1.1.1 Non-text Content (Level A)</a>.</span></li><li>A page language that was never set, so screen readers may read English with the wrong voice and pronunciation. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/language-of-page.html\" class=\"cs-wcag\">WCAG 3.1.1 Language of Page (Level A)</a>.</span></li></ul>",
+   "after_text": "<p>0 errors and 0 alerts. The 36 best-practice notes are informational, such as decorative icons hidden from screen readers.</p>",
+   "why_title": "",
+   "why_text": ""
+  },
+  {
+   "title": "Code quality: W3C HTML validator",
+   "before_image": "",
+   "after_image": "roxbury-after-w3c-validator.webp",
+   "before_text": "<p>143 HTML errors and 63 warnings on the homepage (W3C Nu HTML Checker). Browsers try to guess what broken code means, and screen readers depend on that guess, so code errors often turn into accessibility problems. The main ones:</p><ul><li>27 lists placed directly inside other lists, the same broken menu code that made screen readers announce the wrong number of items. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html\" class=\"cs-wcag\">WCAG 1.3.1 Info and Relationships (Level A)</a>.</span></li><li>16 duplicate IDs, mostly left over from text pasted into the editor. Labels and buttons that point to an ID can land on the wrong element.</li><li>17 headings and paragraphs placed inside inline elements where they are not allowed.</li><li>8 elements with the same attribute written twice, and unclosed or stray tags that leave the page structure for the browser to guess.</li><li>A menu list given the role of a tab panel, which tells screen readers it is something it is not. <span class=\"cs-sc\">Fails <a href=\"https://www.w3.org/WAI/WCAG21/Understanding/name-role-value.html\" class=\"cs-wcag\">WCAG 4.1.2 Name, Role, Value (Level A)</a>.</span></li><li>55 style rules placed inside the page body instead of the stylesheet.</li><li>No main heading (h1) on the homepage. Not a WCAG failure on its own, but screen reader users jump to the h1 to find where the page starts.</li></ul>",
+   "after_text": "<p>0 errors and 0 warnings: \"Document checking completed. No errors or warnings to show.\"</p><p>We test every page with the W3C Markup Validator so there are no HTML, script or CSS errors in our code. The only errors you may find are in code inserted by a third-party service, such as an embedded calendar or catalog widget, which we cannot change.</p><p>The theme is hand-coded with semantic HTML: one h1 per page, real lists, buttons and headings, unique IDs, and all styles in the stylesheet.</p>",
+   "why_title": "",
+   "why_text": ""
+  },
+  {
+   "title": "Performance",
+   "before_image": "roxbury-before-performance-pingdom.webp",
+   "after_image": "roxbury-after-performance-pingdom.webp",
+   "before_text": "<p>Performance grade D (62), 17.2 MB page size, 365 requests and a 2.48 s load time. Files were not compressed and had no cache headers.</p>",
+   "after_text": "<p>Performance grade A (93), 3.8 MB page size, 41 requests and a 624 ms load time: 78% less to download, 89% fewer requests and about four times faster. Files are now compressed, and the page makes far fewer calls to outside servers.</p>",
+   "why_title": "",
+   "why_text": ""
+  },
+  {
+   "title": "Maintenance",
+   "before_image": "",
+   "after_image": "",
+   "before_text": "<p>A hosted platform: the library could not fix accessibility problems in the menu or templates, only report them.</p>",
+   "after_text": "<p>WordPress with 8 plugins, and only one, Advanced Custom Fields, is required for the site to run. <mark class=\"todo\">List the other 7.</mark> Fewer plugins means fewer updates, fewer conflicts and less to secure.</p>",
+   "why_title": "",
+   "why_text": ""
+  }
+ ]
+}
