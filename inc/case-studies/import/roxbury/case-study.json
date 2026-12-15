@@ -182,7 +182,7 @@
    "before_image": "",
    "after_image": "",
    "before_text": "<p>A hosted platform: the library could not fix accessibility problems in the menu or templates, only report them.</p>",
-   "after_text": "<p>WordPress with 8 plugins, and only one, Advanced Custom Fields, is required for the site to run. <mark class=\"todo\">List the other 7.</mark> Fewer plugins means fewer updates, fewer conflicts and less to secure.</p>",
+   "after_text": "<p>WordPress with 8 plugins, and only one, Advanced Custom Fields, is required for the site to run. Fewer plugins means fewer updates, fewer conflicts and less to secure.</p>",
    "why_title": "",
    "why_text": ""
   }
