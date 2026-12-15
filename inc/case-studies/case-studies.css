@@ -3,7 +3,6 @@
 .case-study .cs-facts { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin: 0 0 2.5rem; padding: 0; }
 .case-study .cs-facts dt { font-weight: 700; font-size: 1.6rem; color: #595959; text-transform: uppercase; letter-spacing: .05em; }
 .case-study .cs-facts dd { margin: 0; font-size: 1.8rem; }
-.case-study .cs-intro { max-width: 80rem; }
 .case-study .cs-highlights { list-style: none; margin: 3rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); gap: 2rem; }
 .case-study .cs-highlights li { background: #f6f6f7; border-radius: 1.2rem; padding: 2rem 2.4rem; margin: 0; }
 .case-study .cs-hl-label { display: block; font-weight: 700; font-size: 1.8rem; margin-bottom: 1.2rem; }
