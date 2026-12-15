@@ -205,6 +205,18 @@
                     "delay": 0
                 }
             ]
+        },
+        {
+            "key": "field_ioncs_testing",
+            "label": "How we test every page",
+            "name": "cs_testing",
+            "type": "wysiwyg",
+            "instructions": "Optional. Shown before the results table under the heading \"How we test every page\".",
+            "required": 0,
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
         }
     ],
     "location": [
@@ -225,5 +237,5 @@
     "active": true,
     "description": "Before/after case study. Local JSON: inc/case-studies/.",
     "show_in_rest": 0,
-    "modified": 1765756801
+    "modified": 1765756802
 }

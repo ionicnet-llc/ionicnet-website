@@ -14,6 +14,7 @@ while ( have_posts() ) :
 	$metrics  = (array) ( get_field( 'cs_metrics' ) ?: array() );
 	$sections = (array) ( get_field( 'cs_sections' ) ?: array() );
 	$measured = (string) get_field( 'cs_measured' );
+	$testing  = (string) get_field( 'cs_testing' );
 	$top      = array_values( array_filter( $metrics, fn( $m ) => ! empty( $m['highlight'] ) ) );
 	?>
 <article class="postarea case-study">
@@ -74,6 +75,13 @@ while ( have_posts() ) :
    <?php endif; ?>
   </section>
   <?php endforeach; ?>
+
+  <?php if ( $testing ) : ?>
+  <section class="cs-testing" aria-labelledby="cs-testing-title">
+   <h2 id="cs-testing-title">How we test every page</h2>
+   <div class="cs-why"><?php echo wp_kses_post( $testing ); ?></div>
+  </section>
+  <?php endif; ?>
 
   <?php if ( $metrics ) : ?>
   <section class="cs-results" aria-labelledby="cs-results-title">
