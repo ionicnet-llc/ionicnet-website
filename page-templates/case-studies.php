@@ -1,21 +1,31 @@
 <?php
 /**
- * Case studies archive (/case-studies/): one card per case study, linked to the full before / after page.
- * The whole card is the link (image, title, client), so the image needs no alt text of its own.
+ * Template Name: Case Studies
+ *
+ * The page's title and text first, then one card per published case study (newest first),
+ * each linked to its before / after page. The whole card is the link (image, title, client),
+ * so the image needs no alt text of its own. The page keeps its own SEO settings.
  */
 get_header();
 ?>
 <div class="postarea case-studies">
  <div class="ion-container">
-  <h1 class="page-title"><?php esc_html_e( 'Case Studies', 'ionicnet' ); ?></h1>
-  <p class="cs-archive-intro"><?php esc_html_e( 'Before and after: what changed when we rebuilt each website, measured with the same tools on the old site and the new one.', 'ionicnet' ); ?></p>
+  <?php while ( have_posts() ) : the_post(); ?>
+  <h1 class="page-title"><?php the_title(); ?></h1>
+  <div class="cs-archive-intro"><?php the_content(); ?></div>
+  <?php endwhile; ?>
 
-  <?php if ( have_posts() ) : ?>
+  <?php
+  $studies = new WP_Query( array(
+	'post_type'      => 'case_study',
+	'post_status'    => 'publish',
+	'posts_per_page' => -1,
+	'no_found_rows'  => true,
+  ) );
+  if ( $studies->have_posts() ) : ?>
   <ul class="cs-cards" role="list">
-   <?php while ( have_posts() ) : the_post();
-	$client   = (string) get_field( 'cs_client' );
-	$location = (string) get_field( 'cs_location' );
-	$meta     = implode( ', ', array_filter( array( $client, $location ) ) );
+   <?php while ( $studies->have_posts() ) : $studies->the_post();
+	$meta = implode( ', ', array_filter( array( (string) get_field( 'cs_client' ), (string) get_field( 'cs_location' ) ) ) );
 	?>
    <li>
     <a class="cs-card" href="<?php the_permalink(); ?>">
@@ -29,9 +39,8 @@ get_header();
      </span>
     </a>
    </li>
-   <?php endwhile; ?>
+   <?php endwhile; wp_reset_postdata(); ?>
   </ul>
-  <?php the_posts_pagination(); ?>
   <?php else : ?>
   <p><?php esc_html_e( 'Case studies are coming soon.', 'ionicnet' ); ?></p>
   <?php endif; ?>

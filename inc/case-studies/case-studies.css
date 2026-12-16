@@ -45,9 +45,10 @@
 .case-study .cs-testing { padding: 4rem 0; border-top: 1px solid #ddd; }
 .case-study .cs-testing .cs-why { margin-top: 0; }
 @media (min-width: 768px) { .case-study .cs-side { margin-bottom: 0; } }
-/* Archive cards (archive-case_study.php) */
+/* Cards (page-templates/case-studies.php) */
 .case-studies { padding-top: 4rem; padding-bottom: 6rem; }
 .case-studies .cs-archive-intro { font-size: 2rem; margin-bottom: 4rem; }
+.case-studies .cs-archive-intro > :last-child { margin-bottom: 0; }
 .case-studies .cs-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 4rem; }
 .case-studies .cs-cards li { margin: 0; display: flex; }
 .case-studies .cs-card { display: flex; flex-direction: column; width: 100%; background: #fff; border: 1px solid #ddd; border-radius: 1.2rem; overflow: hidden; color: #332e37; text-decoration: none; box-shadow: 0 .4rem 2rem rgba(0,0,0,.08); transition: box-shadow .2s, transform .2s; }

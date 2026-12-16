@@ -2,11 +2,11 @@
 /**
  * Case Studies
  * File: /inc/case-studies/case-studies.php
- * Version: 2.2
+ * Version: 2.3
  * Date: 12/15/26
  *
- * Custom post type for before / after case studies: archive-case_study.php lists them as cards at /case-studies/,
- * single-case_study.php shows each one.
+ * Custom post type for before / after case studies: a page using the "Case Studies" template
+ * (page-templates/case-studies.php) lists them as cards, single-case_study.php shows each one.
  *   - Fields: local JSON next to this file (group_ionicnet_case_study.json), in the order they are entered.
  *   - Featured image: the ACF image field _thumbnail_id (exact size), so the core Featured Image box is hidden.
  *   - Uploads from a case study go to wp-content/uploads/case-studies/, so they can be moved as one folder.
@@ -45,7 +45,7 @@ function ionicnet_register_case_studies_cpt() {
 		'rewrite'         => array( 'slug' => 'case-studies' ),
 		'capability_type' => 'post',
 		'map_meta_cap'    => true,
-		'has_archive'     => true,
+		'has_archive'     => false, // listed by the Case Studies page template instead
 		'menu_position'   => 20,
 		'supports'        => array( 'title', 'editor', 'thumbnail', 'excerpt', 'revisions' ),
 		'show_in_rest'    => true,
@@ -53,17 +53,10 @@ function ionicnet_register_case_studies_cpt() {
 }
 add_action( 'init', 'ionicnet_register_case_studies_cpt' );
 
-/* The archive needs new rewrite rules: refresh them when the theme is switched on. */
+/* The post type's addresses need rewrite rules: refresh them when the theme is switched on. */
 add_action( 'after_switch_theme', function () {
 	ionicnet_register_case_studies_cpt();
 	flush_rewrite_rules();
-} );
-
-/* Archive: newest first, all on one page up to 24. */
-add_action( 'pre_get_posts', function ( $q ) {
-	if ( ! is_admin() && $q->is_main_query() && $q->is_post_type_archive( 'case_study' ) ) {
-		$q->set( 'posts_per_page', 24 );
-	}
 } );
 
 if ( is_admin() ) {
