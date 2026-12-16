@@ -100,7 +100,7 @@
    "title": "Homepage",
    "before_image": "roxbury-before-full-page.webp",
    "after_image": "roxbury-after-full-page.webp",
-   "before_text": "<p>A homepage that relied too much on designed images to communicate, which creates many accessibility problems. Screen readers cannot read text inside pictures (only the alt text, when there is any), search engines cannot index it, and it turns blurry or too small when zoomed or viewed on a phone. The page weighed 17.2 MB and made 365 requests.</p>",
+   "before_text": "<p>The homepage was visually heavy and used too many images to communicate instead of text, which creates many accessibility problems. Screen readers cannot read text inside pictures (only the alt text, when there is any), search engines cannot index it, and it turns blurry or too small when zoomed or viewed on a phone. The page weighed 17.2 MB and made 365 requests.</p>",
    "after_text": "<p>Real text everywhere: library hours in the header, upcoming programs as a list, services and resources as labeled cards. Photos support the text instead of carrying it. The page reads the same with a screen reader, zoomed to 200%, or on a phone.</p>",
    "why_title": "",
    "why_text": ""
