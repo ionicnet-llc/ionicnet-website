@@ -9,25 +9,25 @@
  "cs_services": "Website redesign, accessibility, content restructuring, hosting",
  "cs_metrics": [
   {
-   "metric": "Accessibility violations (IBM Equal Access)",
+   "metric": "Accessibility failures (IBM Equal Access Accessibility Checker)",
    "before": "220",
    "after": "0",
    "highlight": 1
   },
   {
-   "metric": "Accessibility issues (axe DevTools)",
+   "metric": "Accessibility failures (axe DevTools)",
    "before": "101",
    "after": "0",
    "highlight": 1
   },
   {
-   "metric": "Accessibility errors (ARC Toolkit)",
+   "metric": "Accessibility failures (ARC Toolkit)",
    "before": "308",
    "after": "0",
    "highlight": 1
   },
   {
-   "metric": "Color contrast errors (ARC Toolkit)",
+   "metric": "Color contrast failures (ARC Toolkit)",
    "before": "205",
    "after": "0",
    "highlight": 0
