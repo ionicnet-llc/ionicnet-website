@@ -45,13 +45,13 @@
    "highlight": 0
   },
   {
-   "metric": "HTML errors (W3C validator)",
+   "metric": "HTML errors on the homepage (W3C validator)",
    "before": "143",
    "after": "0",
    "highlight": 1
   },
   {
-   "metric": "HTML warnings (W3C validator)",
+   "metric": "HTML warnings on the homepage (W3C validator)",
    "before": "63",
    "after": "0",
    "highlight": 0
