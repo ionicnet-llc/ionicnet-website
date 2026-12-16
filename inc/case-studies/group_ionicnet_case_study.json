@@ -104,6 +104,18 @@
             ]
         },
         {
+            "key": "field_ioncs_summary",
+            "label": "Summary",
+            "name": "cs_summary",
+            "type": "wysiwyg",
+            "instructions": "Optional. Shown after the highlight cards, before the comparisons, under the heading \"Summary\".",
+            "required": 0,
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
             "key": "field_ioncs_measured",
             "label": "How results were measured",
             "name": "cs_measured",
@@ -237,5 +249,5 @@
     "active": true,
     "description": "Before/after case study. Local JSON: inc/case-studies/.",
     "show_in_rest": 0,
-    "modified": 1765756802
+    "modified": 1765756803
 }

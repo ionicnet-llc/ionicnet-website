@@ -1,6 +1,6 @@
 {
  "title": "Roxbury Public Library website redesign",
- "content": "<p>Roxbury Public Library was seeking a new website. IonicNet built it as a custom WordPress site designed around usability, accessibility and inclusive design guidelines: fewer pages, clearer menus, real text instead of text in images, and accessibility built into every component rather than added afterwards.</p>",
+ "content": "<p>Roxbury Public Library was seeking a new website. IonicNet built it as a custom WordPress site designed around usability, accessibility and universal design guidelines: fewer pages, clearer menus, real text instead of text in images, and accessibility built into every component rather than added afterwards.</p>",
  "excerpt": "A custom WordPress rebuild: zero errors in three accessibility scanners and the W3C validator, 46 pages instead of 76, and a homepage 78% lighter.",
  "thumbnail": "roxbury-card.webp",
  "cs_client": "Roxbury Public Library",
@@ -186,5 +186,6 @@
    "why_title": "",
    "why_text": ""
   }
- ]
+ ],
+ "cs_summary": "<ul><li><strong>Accessibility:</strong> from 220, 101 and 282 failures on the homepage in IBM Equal Access, axe DevTools and ARC Toolkit to 0 in all three, with every page also tested by hand and with four screen readers.</li><li><strong>Code quality:</strong> from 143 HTML errors on the homepage to 0 in the W3C validator.</li><li><strong>Findability:</strong> 46 pages instead of 76, a one-level menu with seven plainly named sections, and related topics grouped with accessible accordions and tabs.</li><li><strong>Performance:</strong> the homepage went from 17.2 MB to 3.8 MB, from 365 requests to 41, and loads about four times faster.</li><li><strong>Upkeep:</strong> 8 plugins, only one of them required, and content staff can update without a designer.</li></ul><h3>Where WCAG conformance stands</h3><p>The website IonicNet built has no failures in automated scans and passed manual testing. Full WCAG 2.1 AA conformance for the library is still a work in progress, and that is by design of the standard: under WCAG's <a href=\"https://www.w3.org/TR/WCAG21/#cc3\">conformance requirement 5.2.3, Complete processes</a>, when a page is one step in a process, every step must conform. When a patron places a hold, registers for a program or borrows an e-book, some of those steps happen on third-party services such as the catalog, the events calendar and digital library platforms. Those services are run by their vendors, outside the website, so the library's full conformance also depends on them.</p>"
 }

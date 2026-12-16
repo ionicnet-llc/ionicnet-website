@@ -198,7 +198,7 @@ function ionicnet_cs_import( string $file, int $post_id = 0 ): int|WP_Error {
 		$set( '_thumbnail_id', $thumb );
 		set_post_thumbnail( $post_id, $thumb );
 	}
-	foreach ( array( 'cs_client', 'cs_location', 'cs_launch', 'cs_services', 'cs_measured', 'cs_testing' ) as $name ) {
+	foreach ( array( 'cs_client', 'cs_location', 'cs_launch', 'cs_services', 'cs_summary', 'cs_measured', 'cs_testing' ) as $name ) {
 		$set( $name, (string) ( $data[ $name ] ?? '' ) );
 	}
 	$set( 'cs_metrics', array_map( fn( $m ) => array(

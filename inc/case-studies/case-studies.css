@@ -43,6 +43,8 @@
 .case-study .cs-why > :last-child { margin-bottom: 0; }
 .case-study .cs-why a, .case-study .cs-side p a, .case-study .cs-side li a, .case-study .cs-measured a { text-decoration: underline; }
 .case-study .cs-testing { padding: 4rem 0; border-top: 1px solid #ddd; }
+.case-study .cs-summary { padding: 4rem 0 2rem; }
+.case-study .cs-summary .cs-why { margin-top: 0; }
 .case-study .cs-testing .cs-why { margin-top: 0; }
 @media (min-width: 768px) { .case-study .cs-side { margin-bottom: 0; } }
 /* Cards (page-templates/case-studies.php) */

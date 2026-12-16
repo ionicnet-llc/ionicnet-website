@@ -15,6 +15,7 @@ while ( have_posts() ) :
 	$sections = (array) ( get_field( 'cs_sections' ) ?: array() );
 	$measured = (string) get_field( 'cs_measured' );
 	$testing  = (string) get_field( 'cs_testing' );
+	$summary  = (string) get_field( 'cs_summary' );
 	$top      = array_values( array_filter( $metrics, fn( $m ) => ! empty( $m['highlight'] ) ) );
 	?>
 <article class="postarea case-study">
@@ -47,6 +48,13 @@ while ( have_posts() ) :
    </ul>
    <?php endif; ?>
   </header>
+
+  <?php if ( $summary ) : ?>
+  <section class="cs-summary" aria-labelledby="cs-summary-title">
+   <h2 id="cs-summary-title">Summary</h2>
+   <div class="cs-why"><?php echo wp_kses_post( $summary ); ?></div>
+  </section>
+  <?php endif; ?>
 
   <?php foreach ( $sections as $i => $s ) :
 	$title = (string) ( $s['title'] ?? '' );
