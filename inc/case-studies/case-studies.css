@@ -47,7 +47,7 @@
 .case-study .cs-summary .cs-why { margin-top: 0; }
 .case-study .cs-testing .cs-why { margin-top: 0; }
 @media (min-width: 768px) { .case-study .cs-side { margin-bottom: 0; } }
-/* Cards (page-templates/case-studies.php) */
+/* Cards (page-templates/case-studies.php and learn.php) */
 .case-studies { padding-top: 4rem; padding-bottom: 6rem; }
 .case-studies .cs-archive-intro { font-size: 2rem; margin-bottom: 4rem; }
 .case-studies .cs-archive-intro > :last-child { margin-bottom: 0; }
@@ -62,3 +62,8 @@
 .case-studies .cs-card-text { margin: 1.2rem 0 0; font-size: 1.7rem; }
 @media (prefers-reduced-motion: reduce) { .case-studies .cs-card, .case-studies .cs-card:hover { transition: none; transform: none; } }
 @media (max-width: 767.98px) { .case-study .ion-gx-5 { --ion-gutter-x: 1.5rem; } }
+.case-studies .cs-pages { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 1rem; }
+.case-studies .cs-pages .page-numbers { display: inline-block; min-width: 4.4rem; padding: .8rem 1.4rem; border: 1px solid #332e37; border-radius: 3rem; background: #fff; color: #332e37; font-size: 1.7rem; text-align: center; text-decoration: none; }
+.case-studies .cs-pages .page-numbers.dots { border-color: transparent; }
+.case-studies .cs-pages a.page-numbers:hover { background: #332e37; color: #fff; }
+.case-studies .cs-pages .page-numbers.current { border-color: #d80b6f; background: #d80b6f; color: #fff; }

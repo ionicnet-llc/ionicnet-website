@@ -29,7 +29,7 @@ get_header();
    <?php while ( $studies->have_posts() ) : $studies->the_post();
 	$meta = implode( ', ', array_filter( array( (string) get_field( 'cs_client' ), (string) get_field( 'cs_location' ) ) ) );
 	?>
-   <div class="ion-col-md-6 ion-mb-5">
+   <div class="ion-col-md-6 ion-col-lg-4 ion-mb-5">
     <a class="cs-card" href="<?php the_permalink(); ?>">
      <?php if ( has_post_thumbnail() ) : ?>
      <?php the_post_thumbnail( 'full', array( 'class' => 'cs-card-img', 'alt' => '', 'loading' => 'lazy', 'decoding' => 'async' ) ); ?>
