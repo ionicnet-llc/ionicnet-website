@@ -100,7 +100,7 @@
  </div>
 </div>
 <?php endif; ?>
-<?php if(have_rows('services',986)): ?>
+<?php if(have_rows('services')): ?>
 <div class="home-services">
  <div class="ion-container">
   <div class="ion-row">
@@ -109,10 +109,11 @@
     <?php echo acf_esc_html(get_field('services_intro'));?> </div>
   </div>
   <div class="ion-row">
-   <?php while(have_rows('services',986)): the_row(); ?>
+   <?php while(have_rows('services')): the_row(); ?>
    <div class="ion-col-md-6 ion-mb-5">
-    <?php if( get_sub_field('page_link')): ?>
-    <a class="hvr-float" href="<?php echo (get_sub_field('page_link',986));?>">
+    <?php $link = trim( (string) get_sub_field( 'custom_link' ) ) ?: (string) get_sub_field( 'page_link' ); // Link to a Tab, else Page Link ?>
+    <?php if ( $link ) : ?>
+    <a class="hvr-float" href="<?php echo esc_url( $link ); ?>">
     <?php endif; ?>
     <div class="home-single-service ion-p-5 ion-h-100" style="background: white">
      <div class="ion-row ion-align-items-center ion-mb-2">
@@ -128,7 +129,7 @@
      <?php echo acf_esc_html(get_sub_field('text'));?>
      <div class="icon-circle2"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> </div>
     </div>
-    <?php if( get_sub_field('page_link')): ?>
+    <?php if ( $link ) : ?>
     </a>
     <?php endif; ?>
    </div>

@@ -8,7 +8,7 @@
             "name": "services_section_title",
             "aria-label": "",
             "type": "text",
-            "instructions": "The service boxes under this title are edited on the Solutions page (Pages > Solutions > Services).",
+            "instructions": "The boxes under this title are in Home: Services, Boxes, below.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {

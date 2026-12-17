@@ -15,7 +15,8 @@
    </div>
   </div>
 
-  <?php if(have_rows('services')): ?>
+  <?php // Solutions page: the old services boxes, only until the page has Page Sections (tabs). Then this block can be removed.
+  if ( ! ( function_exists( 'ionic_ps_rows' ) && ionic_ps_rows( (int) get_the_ID() ) ) && have_rows( 'services' ) ) : ?>
   <div class="home-services ion-m-0 ion-p-0" style="background:none">
 
     <div class="ion-row">

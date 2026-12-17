@@ -1,6 +1,6 @@
 {
     "key": "group_6813862c85aff",
-    "title": "Services",
+    "title": "Home: Services, Boxes",
     "fields": [
         {
             "key": "field_6813862c870d7",
@@ -8,7 +8,7 @@
             "name": "services",
             "aria-label": "",
             "type": "repeater",
-            "instructions": "One row per box. These show on this page and on the home page.",
+            "instructions": "One row per box, in the order they show on the home page.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -21,7 +21,7 @@
             "min": 0,
             "max": 0,
             "collapsed": "",
-            "button_label": "Add Row",
+            "button_label": "Add Service",
             "rows_per_page": 20,
             "sub_fields": [
                 {
@@ -101,7 +101,7 @@
                     "name": "page_link",
                     "aria-label": "",
                     "type": "page_link",
-                    "instructions": "",
+                    "instructions": "The whole box links to this page. Leave empty when Link to a Tab is filled in.",
                     "required": 0,
                     "conditional_logic": 0,
                     "wrapper": {
@@ -119,6 +119,28 @@
                     "allow_null": 1,
                     "allow_in_bindings": 0,
                     "parent_repeater": "field_6813862c870d7"
+                },
+                {
+                    "key": "field_ionicnet_service_link",
+                    "label": "Link to a Tab",
+                    "name": "custom_link",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Optional. For example /solutions/#staff-training to open that tab on the Solutions page. Used instead of Page Link.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "allow_in_bindings": 0,
+                    "placeholder": "/solutions/#tab-name",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_6813862c870d7"
                 }
             ]
         }
@@ -126,13 +148,13 @@
     "location": [
         [
             {
-                "param": "page",
+                "param": "page_template",
                 "operator": "==",
-                "value": "986"
+                "value": "page-templates/home.php"
             }
         ]
     ],
-    "menu_order": 0,
+    "menu_order": 4,
     "position": "normal",
     "style": "default",
     "label_placement": "top",
