@@ -35,17 +35,19 @@ while ( have_posts() ) :
 
    <?php if ( $top ) : ?>
    <h2 class="ion-sr-only">Key results</h2>
-   <ul class="cs-highlights" role="list">
+   <div class="ion-row cs-highlights">
     <?php foreach ( $top as $m ) : ?>
-    <li>
+    <div class="ion-col-sm-6 ion-col-lg-4 ion-mb-4">
+     <div class="cs-highlight">
      <span class="cs-hl-label"><?php echo esc_html( $m['metric'] ); ?></span>
      <span class="cs-hl-values">
       <span class="cs-hl-before"><span class="cs-hl-tag">Before</span> <?php echo esc_html( $m['before'] ); ?></span>
       <span class="cs-hl-after"><span class="cs-hl-tag">After</span> <?php echo esc_html( $m['after'] ); ?></span>
      </span>
-    </li>
+     </div>
+    </div>
     <?php endforeach; ?>
-   </ul>
+   </div>
    <?php endif; ?>
   </header>
 

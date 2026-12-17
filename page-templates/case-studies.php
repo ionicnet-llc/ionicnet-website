@@ -25,24 +25,24 @@ get_header();
 	'no_found_rows'  => true,
   ) );
   if ( $studies->have_posts() ) : ?>
-  <ul class="cs-cards" role="list">
+  <div class="ion-row">
    <?php while ( $studies->have_posts() ) : $studies->the_post();
 	$meta = implode( ', ', array_filter( array( (string) get_field( 'cs_client' ), (string) get_field( 'cs_location' ) ) ) );
 	?>
-   <li>
+   <div class="ion-col-md-6 ion-mb-5">
     <a class="cs-card" href="<?php the_permalink(); ?>">
      <?php if ( has_post_thumbnail() ) : ?>
      <?php the_post_thumbnail( 'full', array( 'class' => 'cs-card-img', 'alt' => '', 'loading' => 'lazy', 'decoding' => 'async' ) ); ?>
      <?php endif; ?>
-     <span class="cs-card-body">
+     <div class="cs-card-body">
       <h2 class="cs-card-title"><?php the_title(); ?></h2>
-      <?php if ( $meta ) : ?><span class="cs-card-meta"><?php echo esc_html( $meta ); ?></span><?php endif; ?>
-      <?php if ( has_excerpt() ) : ?><span class="cs-card-text"><?php echo esc_html( get_the_excerpt() ); ?></span><?php endif; ?>
-     </span>
+      <?php if ( $meta ) : ?><p class="cs-card-meta"><?php echo esc_html( $meta ); ?></p><?php endif; ?>
+      <?php if ( has_excerpt() ) : ?><p class="cs-card-text"><?php echo esc_html( get_the_excerpt() ); ?></p><?php endif; ?>
+     </div>
     </a>
-   </li>
+   </div>
    <?php endwhile; wp_reset_postdata(); ?>
-  </ul>
+  </div>
   <?php else : ?>
   <p><?php esc_html_e( 'Case studies are coming soon.', 'ionicnet' ); ?></p>
   <?php endif; ?>
