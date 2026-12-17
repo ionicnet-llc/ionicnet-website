@@ -7,6 +7,9 @@ require_once get_theme_file_path( 'inc/case-studies/case-studies.php' );
 require_once get_theme_file_path( 'inc/js-bundle/js-bundle.php' );
 require_once get_theme_file_path( 'inc/fonts/fonts.php' );
 require_once get_theme_file_path( 'inc/ion-lightbox/ion-lightbox.php' );
+require_once get_theme_file_path( 'inc/site-fields/site-fields.php' ); // ACF fields of the page templates (local JSON)
+require_once get_theme_file_path( 'inc/page-sections/page-sections.php' ); // Page Sections: buttons, boxes, columns, tabs, accordions, tables
+require_once get_theme_file_path( 'inc/announcements/announcements.php' ); // Announcements bar at the top of the website
 require_once get_theme_file_path( 'inc/ionic-seo/ionic-seo.php' );
 require_once get_theme_file_path( 'inc/image-optimizer/image-optimizer.php' );
 

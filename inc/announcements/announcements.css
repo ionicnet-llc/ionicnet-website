@@ -1,0 +1,13 @@
+/* Announcements (inc/announcements), ionicnet.com: light pink #FDE6EE, pink #d80b6f. Joined into assets/css/production.css by inc/js-bundle: edit this file, never production.css. */
+body.ionic-website .ion-announcements-container { position: relative; width: 100%; padding: 1.2rem 0; border-bottom: .3rem solid #d80b6f; background: #FDE6EE; color: #171717; font-size: 1.7rem; }
+body.ionic-website .ion-announcements-container a { color: #171717; text-decoration: underline; }
+body.ionic-website .ion-announcements-container a:hover { text-decoration: none; }
+body.ionic-website .announcementicon { position: absolute; top: .6rem; left: 0; color: #d80b6f; font-size: 2.4rem; }
+body.ionic-website .single-announcement { margin: 0 5rem 0 4.5rem; padding: .4rem 0; border-bottom: .1rem solid #d80b6f; line-height: 1.5; }
+body.ionic-website .single-announcement:last-child { border-bottom: 0; }
+body.ionic-website .single-announcement p { margin: 0 0 .5rem; }
+body.ionic-website .single-announcement > :last-child { margin-bottom: 0; }
+body.ionic-website .btn-close-announcement { position: absolute; top: .2rem; right: 1rem; display: flex; align-items: center; justify-content: center; width: 3rem; height: 3rem; padding: 0; border: 0; border-radius: 50%; background: #332e37; color: #fff; font-size: 2.4rem; line-height: 1; cursor: pointer; }
+body.ionic-website .btn-close-announcement:hover { background: #d80b6f; color: #fff; }
+/* The bar sits above the header, where the hidden skip link would show over it: keep the link clipped until it has focus */
+body.ionic-website .skip-to-content:not(:focus) { clip-path: inset(50%); }

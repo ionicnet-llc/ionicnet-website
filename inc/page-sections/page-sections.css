@@ -1,0 +1,96 @@
+/* Page Sections (inc/page-sections), ionicnet.com: pink #d80b6f, dark #332e37, light #fbf5f3 and #f9f9f9. Joined into assets/css/production.css by inc/js-bundle: edit this file, never production.css. */
+body.ionic-website .ion-ps { display: block; margin-bottom: 5rem; }
+body.ionic-website .ion-ps-title { margin-bottom: 2rem; }
+body.ionic-website .ion-ps-editor > :last-child { margin-bottom: 0; }
+/* 5 per row: the 12-column grid has no 20% column */
+@media (min-width: 992px) { body.ionic-website .ion-ps-buttons .ion-col-lg-fifth { flex: 0 0 auto; width: 20%; } }
+@media (min-width: 1200px) { body.ionic-website .ion-ps .ion-col-xl-fifth { flex: 0 0 auto; width: 20%; } }
+
+/* Buttons */
+body.ionic-website .ion-ps-buttons .ion-ps-title, body.ionic-website .ion-ps-buttons .ion-ps-subtitle { margin-bottom: 1rem; }
+body.ionic-website .ion-ps-buttons > .ion-row { margin-top: 2rem; }
+body.ionic-website .ion-button-col { margin-bottom: 2.5rem; }
+body.ionic-website .ion-button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2rem; width: 100%; height: 100%; padding: 2.5rem 2rem; border: .1rem solid #EAEAEA; border-radius: 2rem; background: #f9f9f9; color: #171717; }
+body.ionic-website .ion-button:hover { border-color: #d80b6f; background: #fff; color: #171717; }
+body.ionic-website .ion-button-icon-wrap { display: block; width: 8rem; height: 8rem; border-radius: 50%; background: #fff; overflow: hidden; line-height: 0; }
+body.ionic-website .ion-button-icon-wrap img { display: block; width: 100%; height: auto; }
+body.ionic-website .ion-button-title { font-size: 1.9rem; font-weight: 600; line-height: 1.3; }
+body.ionic-website .ion-button:hover .ion-button-title { text-decoration: underline; }
+
+/* Card Boxes and Icon Boxes */
+body.ionic-website .ion-box-card { height: 100%; padding: 2.5rem; border: .1rem solid #EAEAEA; border-radius: 2rem; background: #f9f9f9; }
+body.ionic-website h2.ion-box-card__title, body.ionic-website h3.ion-box-card__title { margin-bottom: 1rem; font-size: 2.2rem; font-weight: 600; }
+body.ionic-website .ion-box-card__image img { display: block; width: 100%; height: auto; border-radius: 1rem; }
+body.ionic-website .ion-box-card__content > :last-child { margin-bottom: 0; }
+body.ionic-website .ion-icon-boxes { display: flex; flex-direction: column; gap: 2rem; }
+body.ionic-website .ion-icon-box { display: flex; align-items: flex-start; gap: 2rem; height: auto; }
+body.ionic-website .ion-icon-box__icon { flex: 0 0 auto; width: 10rem; aspect-ratio: 1; border-radius: 50%; background: #fff; overflow: hidden; line-height: 0; }
+body.ionic-website .ion-icon-box__icon img { display: block; width: 100%; height: auto; }
+body.ionic-website .ion-icon-box__body { flex: 1 1 auto; min-width: 0; }
+@media (max-width: 575.98px) {
+  body.ionic-website .ion-icon-box { flex-direction: column; }
+  body.ionic-website .ion-icon-box__icon { width: 8rem; }
+}
+
+/* Link Boxes: the whole box is one link */
+body.ionic-website .cbi-link { display: block; height: 100%; overflow: hidden; border: .1rem solid #EAEAEA; border-radius: 2rem; background: #f9f9f9; color: #171717; }
+body.ionic-website .cbi-link:hover { border-color: #d80b6f; background: #fff; color: #171717; }
+body.ionic-website .cbi-img img { display: block; width: 100%; height: auto; }
+body.ionic-website .b_info { padding: 2rem; }
+body.ionic-website .cbi-link .b_title { margin-bottom: .8rem; font-size: 2.2rem; font-weight: 600; }
+body.ionic-website .cbi-link:hover .b_title { text-decoration: underline; }
+body.ionic-website .cbi-link p { margin-bottom: 0; }
+
+/* Table */
+body.ionic-website .ion-ps-table table { margin-top: 0; }
+
+/* Accordions (Tabs & Accordions, Show As: Accordion) */
+body.ionic-website .ion-accordion-btn { background: #f9f9f9; }
+body.ionic-website .ion-accordion-btn:hover, body.ionic-website .ion-accordion-btn.ion-btn-opened { background: #FDE6EE; }
+body.ionic-website .ion-accordion-btn::after { color: #d80b6f; }
+body.ionic-website .ion-tab-text { font-weight: 600; }
+/* A closed panel is hidden from the keyboard and screen readers too, not only from view */
+body.ionic-website .ion-accordion-panel { visibility: hidden; }
+body.ionic-website .ion-accordion-panel.is-collapsing, body.ionic-website .ion-accordion-panel.ion-panel-opened { visibility: visible; }
+body.ionic-website .ion-accordion-panel-inside > :last-child, body.ionic-website .ion-ps-tabpanel-inside > :last-child { margin-bottom: 0; }
+body.ionic-website .exptabs button { margin-left: .6rem; padding: .6rem 1.6rem; border: .1rem solid #332e37; border-radius: 3rem; background: #fff; color: #332e37; font: inherit; cursor: pointer; }
+body.ionic-website .exptabs button:hover:not(:disabled) { background: #332e37; color: #fff; }
+body.ionic-website .exptabs button:disabled { border-color: #ccc; color: #595959; cursor: default; }
+
+/* Tabs on Top; the side tabs below reuse these rules */
+body.ionic-website .ion-ps-tablist { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; border-bottom: .3rem solid #d80b6f; }
+body.ionic-website .ion-ps-tab { display: flex; align-items: center; gap: .6rem; margin: 0; padding: 1rem 2rem; border: .1rem solid #ccc; border-bottom: 0; border-radius: 1rem 1rem 0 0; background: #f9f9f9; color: #171717; font: inherit; text-align: left; cursor: pointer; }
+body.ionic-website .ion-ps-tab:hover { background: #FDE6EE; }
+body.ionic-website .ion-ps-tab[aria-selected="true"] { border-color: #d80b6f; background: #d80b6f; color: #fff; }
+body.ionic-website .ion-ps-tab .ion-tab-icon { margin: 0; }
+body.ionic-website .ion-ps-tabpanel { padding: 3rem; border: .1rem solid #ccc; border-top: 0; border-radius: 0 0 1rem 1rem; }
+body.ionic-website .ion-ps-tabpanel:focus { outline: none; }
+body.ionic-website .ion-ps-tabpanel:focus-visible { outline: 2px dashed #332e37; outline-offset: .5rem; background: none; }
+body.ionic-website .ion-ps-tab-next { display: inline-block; margin-top: 2rem; padding: .8rem 2rem; border: 0; border-radius: 3rem; background: #332e37; color: #fff; font: inherit; cursor: pointer; }
+body.ionic-website .ion-ps-tab:focus-visible, body.ionic-website .ion-ps-tab-next:focus-visible, body.ionic-website .ion-ps-tab-toggle:focus-visible { outline: 3px solid #171717; outline-offset: 2px; }
+
+/* Tabs on Side: tab list on the left, open panel on the right */
+body.ionic-website .ion-ps-tabset--side { display: grid; grid-template-columns: fit-content(40rem) 1fr; align-items: start; border: .1rem solid #ccc; border-radius: 1rem; overflow: hidden; }
+body.ionic-website .ion-ps-tabset--side .ion-ps-tablist { grid-column: 1; grid-row: 1; flex-direction: column; flex-wrap: nowrap; gap: 0; align-self: stretch; border-right: .1rem solid #ccc; border-bottom: 0; }
+body.ionic-website .ion-ps-tabset--side .ion-ps-tab { width: 100%; padding: 1.4rem 2rem; border: 0; border-bottom: .1rem solid #ccc; border-left: .5rem solid transparent; border-radius: 0; line-height: 1.3; }
+body.ionic-website .ion-ps-tabset--side .ion-tab-text { font-size: 1.7rem; }
+body.ionic-website .ion-ps-tabset--side .ion-ps-tab[aria-selected="true"] { border-left-color: #d80b6f; background: #fff; color: #171717; }
+body.ionic-website .ion-ps-tabset--side .ion-ps-tab:focus-visible { outline-offset: -3px; }
+body.ionic-website .ion-ps-tabset--side .ion-ps-tabpanel { grid-column: 2; grid-row: 1; min-width: 0; border: 0; }
+body.ionic-website .ion-ps-tabset--side .ion-ps-tabpanel:focus-visible { outline-offset: -.5rem; }
+
+/* Tabs on phones, Top and Side: no tab buttons; the items open and close like the accordions (tabs.js) */
+body.ionic-website .ion-ps-tab-heading { display: none; }
+@media (max-width: 767px) {
+  body.ionic-website .ion-ps-tabset, body.ionic-website .ion-ps-tabset--side { display: block; border: 0; border-radius: 0; overflow: visible; }
+  body.ionic-website .ion-ps-tabset .ion-ps-tablist, body.ionic-website .ion-ps-tabset .ion-ps-tab-next { display: none !important; }
+  body.ionic-website .ion-ps-tabset .ion-ps-tabpanel, body.ionic-website .ion-ps-tabset--side .ion-ps-tabpanel { display: block; margin: 0 0 .7rem; padding: 0; border: .1rem solid #ccc; border-radius: .5rem; }
+  body.ionic-website .ion-ps-tab-heading { display: block; margin: 0; font-size: inherit; }
+  body.ionic-website .ion-ps-tab-toggle { position: relative; display: flex; align-items: center; gap: .6rem; width: 100%; padding: .8rem 4.5rem .8rem .8rem; border: 0; border-radius: .5rem; background: #f9f9f9; color: #171717; font: inherit; font-size: 1.9rem; font-weight: 600; line-height: 1.4; text-align: left; cursor: pointer; }
+  body.ionic-website .ion-ps-tab-toggle::after { content: "\25BC"; position: absolute; top: 50%; right: 1rem; width: 3rem; height: 3rem; border-radius: 100%; background: #fff; color: #d80b6f; font-size: 1.6rem; line-height: 3rem; text-align: center; transform: translateY(-50%); }
+  body.ionic-website .ion-ps-tab-toggle[aria-expanded="true"]::after { content: "\25B2"; }
+  body.ionic-website .ion-ps-tab-toggle:hover, body.ionic-website .ion-ps-tab-toggle[aria-expanded="true"] { background: #FDE6EE; }
+  body.ionic-website .ion-ps-tabset .ion-ps-tabpanel-inside { padding: 2rem 1.5rem; }
+}
+@media (forced-colors: active) { body.ionic-website .ion-ps-tab[aria-selected="true"] { border: .3rem solid Highlight; } }
+@media print { body.ionic-website .ion-accordion-panel { height: auto !important; overflow: visible; visibility: visible; } body.ionic-website .exptabs { display: none; } }

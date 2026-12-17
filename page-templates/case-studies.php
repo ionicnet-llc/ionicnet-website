@@ -12,7 +12,9 @@ get_header();
  <div class="ion-container">
   <?php while ( have_posts() ) : the_post(); ?>
   <h1 class="page-title"><?php the_title(); ?></h1>
+  <?php if ( function_exists( 'ionic_page_sections' ) ) { ionic_page_sections( 'above' ); } // Page Sections set to Show Above Page Content ?>
   <div class="cs-archive-intro"><?php the_content(); ?></div>
+  <?php if ( function_exists( 'ionic_page_sections' ) ) { ionic_page_sections( 'below' ); } // Page Sections ?>
   <?php endwhile; ?>
 
   <?php

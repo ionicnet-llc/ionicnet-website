@@ -15,7 +15,9 @@
    </div>
    <div class="ion-col-md-9 ion-pe-md-5">
     <?php if (have_posts()) : while (have_posts()) : the_post(); ?>
+    <?php if ( function_exists( 'ionic_page_sections' ) ) { ionic_page_sections( 'above' ); } // Page Sections set to Show Above Page Content ?>
     <?php the_content(__('Read more', 'ionicnet'));?>
+    <?php if ( function_exists( 'ionic_page_sections' ) ) { ionic_page_sections( 'below' ); } // Page Sections ?>
     <?php edit_post_link(__('(Edit)', 'ionicnet'), '', ''); ?>
     <?php endwhile; endif; ?>
    </div>

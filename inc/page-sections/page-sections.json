@@ -1,0 +1,1746 @@
+{
+    "key": "group_page_sections",
+    "title": "Page Sections",
+    "fields": [
+        {
+            "key": "field_ps_sections",
+            "label": "Page Sections",
+            "name": "page_sections",
+            "type": "flexible_content",
+            "instructions": "Sections show below the page content unless \"Show Above Page Content\" is on. Drag to reorder.",
+            "required": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layouts": {
+                "layout_ps_buttons": {
+                    "key": "layout_ps_buttons",
+                    "name": "buttons",
+                    "label": "Buttons",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ps_buttons_section_show",
+                            "label": "Show This Section",
+                            "name": "ps_section_show",
+                            "type": "true_false",
+                            "instructions": "Hide to take the whole section off the page without deleting it (while testing, or for a while).",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 1,
+                            "ui_on_text": "Show",
+                            "ui_off_text": "Hide",
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_bt_title",
+                            "label": "Section Title",
+                            "name": "ps_title",
+                            "type": "text",
+                            "instructions": "Optional heading shown above this section.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_bt_subtitle",
+                            "label": "Section Subtitle",
+                            "name": "ps_subtitle",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Optional. A short paragraph under the section title.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_ps_bt_anchor",
+                            "label": "Anchor ID",
+                            "name": "ps_anchor",
+                            "type": "text",
+                            "instructions": "Optional. For links like #hours. Letters, numbers and hyphens.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_bt_above",
+                            "label": "Show Above Page Content",
+                            "name": "ps_above",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 0,
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_bt_per_row",
+                            "label": "Buttons Per Row",
+                            "name": "ps_per_row",
+                            "aria-label": "",
+                            "type": "button_group",
+                            "instructions": "On wide screens. Smaller screens show fewer per row.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "1": "1",
+                                "2": "2",
+                                "3": "3",
+                                "4": "4",
+                                "5": "5"
+                            },
+                            "default_value": "4",
+                            "return_format": "value",
+                            "allow_null": 0,
+                            "layout": "horizontal"
+                        },
+                        {
+                            "key": "field_ps_bt_align",
+                            "label": "Buttons Alignment",
+                            "name": "ps_align",
+                            "aria-label": "",
+                            "type": "button_group",
+                            "instructions": "Where a row that isn't full sits.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "center": "Center",
+                                "left": "Left"
+                            },
+                            "default_value": "center",
+                            "return_format": "value",
+                            "allow_null": 0,
+                            "layout": "horizontal"
+                        },
+                        {
+                            "key": "field_ps_bt_items",
+                            "label": "Buttons",
+                            "name": "ps_items",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "min": 0,
+                            "max": 0,
+                            "button_label": "Add Button",
+                            "collapsed": "",
+                            "pagination": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_ps_buttons_item_show",
+                                    "label": "Show This Item",
+                                    "name": "ps_show",
+                                    "type": "true_false",
+                                    "instructions": "Hide to take the item off the page without deleting it.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "ui": 1,
+                                    "default_value": 1,
+                                    "ui_on_text": "Show",
+                                    "ui_off_text": "Hide",
+                                    "message": ""
+                                },
+                                {
+                                    "key": "field_ps_bt_icon",
+                                    "label": "Icon",
+                                    "name": "ps_image",
+                                    "type": "image",
+                                    "instructions": "Exactly 200 × 200 pixels.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "library": "all",
+                                    "preview_size": "thumbnail",
+                                    "min_width": 200,
+                                    "max_width": 200,
+                                    "min_height": 200,
+                                    "max_height": 200
+                                },
+                                {
+                                    "key": "field_ps_bt_item_title",
+                                    "label": "Title",
+                                    "name": "ps_item_title",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_ps_bt_link_to",
+                                    "label": "Link to",
+                                    "name": "ps_link_to",
+                                    "aria-label": "",
+                                    "type": "radio",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "30",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "choices": {
+                                        "page": "A page on this website",
+                                        "custom": "Custom link"
+                                    },
+                                    "default_value": "page",
+                                    "return_format": "value",
+                                    "allow_null": 0,
+                                    "other_choice": 0,
+                                    "layout": "vertical",
+                                    "save_other_choice": 0,
+                                    "allow_in_bindings": 0
+                                },
+                                {
+                                    "key": "field_ps_bt_page",
+                                    "label": "Page",
+                                    "name": "ps_page",
+                                    "aria-label": "",
+                                    "type": "page_link",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": [
+                                        [
+                                            {
+                                                "field": "field_ps_bt_link_to",
+                                                "operator": "==",
+                                                "value": "page"
+                                            }
+                                        ]
+                                    ],
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "post_type": [
+                                        "page",
+                                        "post",
+                                        "guide",
+                                        "case_study"
+                                    ],
+                                    "post_status": [
+                                        "publish"
+                                    ],
+                                    "taxonomy": "",
+                                    "allow_archives": 0,
+                                    "multiple": 0,
+                                    "allow_null": 0,
+                                    "allow_in_bindings": 0
+                                },
+                                {
+                                    "key": "field_ps_bt_url",
+                                    "label": "Custom link",
+                                    "name": "ps_url",
+                                    "aria-label": "",
+                                    "type": "url",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": [
+                                        [
+                                            {
+                                                "field": "field_ps_bt_link_to",
+                                                "operator": "==",
+                                                "value": "custom"
+                                            }
+                                        ]
+                                    ],
+                                    "wrapper": {
+                                        "width": "50",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "placeholder": "https://",
+                                    "allow_in_bindings": 0
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_ps_card_boxes": {
+                    "key": "layout_ps_card_boxes",
+                    "name": "card_boxes",
+                    "label": "Card Boxes",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ps_card_boxes_section_show",
+                            "label": "Show This Section",
+                            "name": "ps_section_show",
+                            "type": "true_false",
+                            "instructions": "Hide to take the whole section off the page without deleting it (while testing, or for a while).",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 1,
+                            "ui_on_text": "Show",
+                            "ui_off_text": "Hide",
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_cb_title",
+                            "label": "Section Title",
+                            "name": "ps_title",
+                            "type": "text",
+                            "instructions": "Optional heading shown above this section.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_cb_anchor",
+                            "label": "Anchor ID",
+                            "name": "ps_anchor",
+                            "type": "text",
+                            "instructions": "Optional. For links like #hours. Letters, numbers and hyphens.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_cb_above",
+                            "label": "Show Above Page Content",
+                            "name": "ps_above",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 0,
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_cb_per_row",
+                            "label": "Per Row",
+                            "name": "ps_per_row",
+                            "type": "button_group",
+                            "instructions": "How many items sit side by side on large screens. Phones always show fewer.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "1": "1",
+                                "2": "2",
+                                "3": "3",
+                                "4": "4",
+                                "5": "5"
+                            },
+                            "default_value": "4",
+                            "return_format": "value",
+                            "allow_null": 0,
+                            "layout": "horizontal"
+                        },
+                        {
+                            "key": "field_ps_cb_items",
+                            "label": "Cards",
+                            "name": "ps_items",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "min": 0,
+                            "max": 0,
+                            "button_label": "Add Card",
+                            "collapsed": "field_ps_cb_item_title",
+                            "pagination": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_ps_card_boxes_item_show",
+                                    "label": "Show This Item",
+                                    "name": "ps_show",
+                                    "type": "true_false",
+                                    "instructions": "Hide to take the item off the page without deleting it.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "20",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "ui": 1,
+                                    "default_value": 1,
+                                    "ui_on_text": "Show",
+                                    "ui_off_text": "Hide",
+                                    "message": ""
+                                },
+                                {
+                                    "key": "field_ps_cb_image",
+                                    "label": "Image",
+                                    "name": "ps_image",
+                                    "type": "image",
+                                    "instructions": "Required size: exactly 560 × 235 pixels. Other sizes are not accepted. Uses the image's Alt Text from the Media Library.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "library": "all",
+                                    "preview_size": "thumbnail",
+                                    "min_width": 560,
+                                    "max_width": 560,
+                                    "min_height": 235,
+                                    "max_height": 235
+                                },
+                                {
+                                    "key": "field_ps_cb_item_title",
+                                    "label": "Title",
+                                    "name": "ps_item_title",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "75",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_ps_cb_content",
+                                    "label": "Content",
+                                    "name": "ps_content",
+                                    "type": "wysiwyg",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "tabs": "all",
+                                    "toolbar": "basic",
+                                    "media_upload": 0,
+                                    "delay": 0
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_ps_icon_boxes": {
+                    "key": "layout_ps_icon_boxes",
+                    "name": "icon_boxes",
+                    "label": "Icon Boxes",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ps_icon_boxes_section_show",
+                            "label": "Show This Section",
+                            "name": "ps_section_show",
+                            "type": "true_false",
+                            "instructions": "Hide to take the whole section off the page without deleting it (while testing, or for a while).",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 1,
+                            "ui_on_text": "Show",
+                            "ui_off_text": "Hide",
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_ib_title",
+                            "label": "Section Title",
+                            "name": "ps_title",
+                            "type": "text",
+                            "instructions": "Optional heading shown above this section.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_ib_anchor",
+                            "label": "Anchor ID",
+                            "name": "ps_anchor",
+                            "type": "text",
+                            "instructions": "Optional. For links like #hours. Letters, numbers and hyphens.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_ib_above",
+                            "label": "Show Above Page Content",
+                            "name": "ps_above",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 0,
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_ib_items",
+                            "label": "Boxes",
+                            "name": "ps_items",
+                            "type": "repeater",
+                            "instructions": "One full-width box per row: the icon on the left, the title and content on the right.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "min": 0,
+                            "max": 0,
+                            "button_label": "Add Box",
+                            "collapsed": "field_ps_ib_item_title",
+                            "pagination": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_ps_icon_boxes_item_show",
+                                    "label": "Show This Item",
+                                    "name": "ps_show",
+                                    "type": "true_false",
+                                    "instructions": "Hide to take the item off the page without deleting it.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "20",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "ui": 1,
+                                    "default_value": 1,
+                                    "ui_on_text": "Show",
+                                    "ui_off_text": "Hide",
+                                    "message": ""
+                                },
+                                {
+                                    "key": "field_ps_ib_icon",
+                                    "label": "Icon",
+                                    "name": "ps_image",
+                                    "type": "image",
+                                    "instructions": "Exactly 200 × 200 pixels. Decorative.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "15",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "library": "all",
+                                    "preview_size": "thumbnail",
+                                    "min_width": 200,
+                                    "max_width": 200,
+                                    "min_height": 200,
+                                    "max_height": 200
+                                },
+                                {
+                                    "key": "field_ps_ib_item_title",
+                                    "label": "Title",
+                                    "name": "ps_item_title",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "85",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_ps_ib_content",
+                                    "label": "Content",
+                                    "name": "ps_content",
+                                    "type": "wysiwyg",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "tabs": "all",
+                                    "toolbar": "full",
+                                    "media_upload": 1,
+                                    "delay": 0
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_ps_link_boxes": {
+                    "key": "layout_ps_link_boxes",
+                    "name": "link_boxes",
+                    "label": "Link Boxes",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ps_link_boxes_section_show",
+                            "label": "Show This Section",
+                            "name": "ps_section_show",
+                            "type": "true_false",
+                            "instructions": "Hide to take the whole section off the page without deleting it (while testing, or for a while).",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 1,
+                            "ui_on_text": "Show",
+                            "ui_off_text": "Hide",
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_lb_title",
+                            "label": "Section Title",
+                            "name": "ps_title",
+                            "type": "text",
+                            "instructions": "Optional heading shown above this section.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_lb_anchor",
+                            "label": "Anchor ID",
+                            "name": "ps_anchor",
+                            "type": "text",
+                            "instructions": "Optional. For links like #hours. Letters, numbers and hyphens.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_lb_above",
+                            "label": "Show Above Page Content",
+                            "name": "ps_above",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 0,
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_lb_per_row",
+                            "label": "Per Row",
+                            "name": "ps_per_row",
+                            "type": "button_group",
+                            "instructions": "How many items sit side by side on large screens. Phones always show fewer.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "100",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "1": "1",
+                                "2": "2",
+                                "3": "3",
+                                "4": "4",
+                                "5": "5"
+                            },
+                            "default_value": "4",
+                            "return_format": "value",
+                            "allow_null": 0,
+                            "layout": "horizontal"
+                        },
+                        {
+                            "key": "field_ps_lb_items",
+                            "label": "Boxes",
+                            "name": "ps_items",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "min": 0,
+                            "max": 0,
+                            "button_label": "Add Box",
+                            "collapsed": "field_ps_lb_item_title",
+                            "pagination": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_ps_link_boxes_item_show",
+                                    "label": "Show This Item",
+                                    "name": "ps_show",
+                                    "type": "true_false",
+                                    "instructions": "Hide to take the item off the page without deleting it.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "20",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "ui": 1,
+                                    "default_value": 1,
+                                    "ui_on_text": "Show",
+                                    "ui_off_text": "Hide",
+                                    "message": ""
+                                },
+                                {
+                                    "key": "field_ps_lb_image",
+                                    "label": "Image",
+                                    "name": "ps_image",
+                                    "type": "image",
+                                    "instructions": "Required size: exactly 560 × 235 pixels. Other sizes are not accepted. Decorative.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "20",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "library": "all",
+                                    "preview_size": "thumbnail",
+                                    "min_width": 560,
+                                    "max_width": 560,
+                                    "min_height": 235,
+                                    "max_height": 235
+                                },
+                                {
+                                    "key": "field_ps_lb_item_title",
+                                    "label": "Title",
+                                    "name": "ps_item_title",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "wrapper": {
+                                        "width": "40",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_ps_lb_link_to",
+                                    "label": "Link to",
+                                    "name": "ps_link_to",
+                                    "aria-label": "",
+                                    "type": "radio",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "choices": {
+                                        "page": "A page on this website",
+                                        "custom": "Custom link"
+                                    },
+                                    "default_value": "page",
+                                    "return_format": "value",
+                                    "allow_null": 0,
+                                    "other_choice": 0,
+                                    "layout": "vertical",
+                                    "save_other_choice": 0,
+                                    "allow_in_bindings": 0
+                                },
+                                {
+                                    "key": "field_ps_lb_page",
+                                    "label": "Page",
+                                    "name": "ps_page",
+                                    "aria-label": "",
+                                    "type": "page_link",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": [
+                                        [
+                                            {
+                                                "field": "field_ps_lb_link_to",
+                                                "operator": "==",
+                                                "value": "page"
+                                            }
+                                        ]
+                                    ],
+                                    "wrapper": {
+                                        "width": "35",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "post_type": [
+                                        "page",
+                                        "post",
+                                        "guide",
+                                        "case_study"
+                                    ],
+                                    "post_status": [
+                                        "publish"
+                                    ],
+                                    "taxonomy": "",
+                                    "allow_archives": 0,
+                                    "multiple": 0,
+                                    "allow_null": 0,
+                                    "allow_in_bindings": 0
+                                },
+                                {
+                                    "key": "field_ps_lb_url",
+                                    "label": "Custom link",
+                                    "name": "ps_url",
+                                    "aria-label": "",
+                                    "type": "url",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": [
+                                        [
+                                            {
+                                                "field": "field_ps_lb_link_to",
+                                                "operator": "==",
+                                                "value": "custom"
+                                            }
+                                        ]
+                                    ],
+                                    "wrapper": {
+                                        "width": "35",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "placeholder": "https://",
+                                    "allow_in_bindings": 0
+                                },
+                                {
+                                    "key": "field_ps_lb_text",
+                                    "label": "Short Text",
+                                    "name": "ps_text",
+                                    "type": "textarea",
+                                    "instructions": "Plain text only. The whole box is already a link, so links cannot be added here.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "80",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 2,
+                                    "new_lines": "br",
+                                    "maxlength": 250
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_ps_editor": {
+                    "key": "layout_ps_editor",
+                    "name": "editor",
+                    "label": "Content Editor",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ps_editor_section_show",
+                            "label": "Show This Section",
+                            "name": "ps_section_show",
+                            "type": "true_false",
+                            "instructions": "Hide to take the whole section off the page without deleting it (while testing, or for a while).",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 1,
+                            "ui_on_text": "Show",
+                            "ui_off_text": "Hide",
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_ed_title",
+                            "label": "Section Title",
+                            "name": "ps_title",
+                            "type": "text",
+                            "instructions": "Optional heading shown above this section.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_ed_anchor",
+                            "label": "Anchor ID",
+                            "name": "ps_anchor",
+                            "type": "text",
+                            "instructions": "Optional. For links like #hours. Letters, numbers and hyphens.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_ed_above",
+                            "label": "Show Above Page Content",
+                            "name": "ps_above",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 0,
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_ed_content",
+                            "label": "Content",
+                            "name": "ps_content",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 1,
+                            "delay": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_ps_columns": {
+                    "key": "layout_ps_columns",
+                    "name": "columns",
+                    "label": "Columns",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ps_columns_section_show",
+                            "label": "Show This Section",
+                            "name": "ps_section_show",
+                            "type": "true_false",
+                            "instructions": "Hide to take the whole section off the page without deleting it (while testing, or for a while).",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 1,
+                            "ui_on_text": "Show",
+                            "ui_off_text": "Hide",
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_co_title",
+                            "label": "Section Title",
+                            "name": "ps_title",
+                            "type": "text",
+                            "instructions": "Optional heading shown above this section.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_co_anchor",
+                            "label": "Anchor ID",
+                            "name": "ps_anchor",
+                            "type": "text",
+                            "instructions": "Optional. For links like #hours. Letters, numbers and hyphens.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_co_above",
+                            "label": "Show Above Page Content",
+                            "name": "ps_above",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 0,
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_co_layout",
+                            "label": "Column Layout",
+                            "name": "ps_layout",
+                            "type": "select",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "6-6": "1/2 + 1/2",
+                                "4-4-4": "1/3 + 1/3 + 1/3",
+                                "3-3-3-3": "1/4 each (4 columns)",
+                                "4-8": "1/3 + 2/3",
+                                "8-4": "2/3 + 1/3",
+                                "3-9": "1/4 + 3/4",
+                                "9-3": "3/4 + 1/4"
+                            },
+                            "default_value": "6-6",
+                            "return_format": "value",
+                            "allow_null": 0,
+                            "multiple": 0,
+                            "ui": 0
+                        },
+                        {
+                            "key": "field_ps_co_col_1",
+                            "label": "Column 1",
+                            "name": "ps_col_1",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 1,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_ps_co_col_2",
+                            "label": "Column 2",
+                            "name": "ps_col_2",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 1,
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_ps_co_col_3",
+                            "label": "Column 3",
+                            "name": "ps_col_3",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 1,
+                            "delay": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ps_co_layout",
+                                        "operator": "==",
+                                        "value": "4-4-4"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "field": "field_ps_co_layout",
+                                        "operator": "==",
+                                        "value": "3-3-3-3"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "key": "field_ps_co_col_4",
+                            "label": "Column 4",
+                            "name": "ps_col_4",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "tabs": "all",
+                            "toolbar": "full",
+                            "media_upload": 1,
+                            "delay": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_ps_co_layout",
+                                        "operator": "==",
+                                        "value": "3-3-3-3"
+                                    }
+                                ]
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_ps_tabs": {
+                    "key": "layout_ps_tabs",
+                    "name": "tabs",
+                    "label": "Tabs & Accordions",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ps_tabs_section_show",
+                            "label": "Show This Section",
+                            "name": "ps_section_show",
+                            "type": "true_false",
+                            "instructions": "Hide to take the whole section off the page without deleting it (while testing, or for a while).",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 1,
+                            "ui_on_text": "Show",
+                            "ui_off_text": "Hide",
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_tab_title",
+                            "label": "Section Title",
+                            "name": "ps_title",
+                            "type": "text",
+                            "instructions": "Optional heading shown above this section.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_tab_above",
+                            "label": "Show Above Page Content",
+                            "name": "ps_above",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "25",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 0,
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_tab_position",
+                            "label": "Show As",
+                            "name": "ps_tab_position",
+                            "type": "button_group",
+                            "instructions": "Accordion: titles stacked, each opens below its title. Tabs on Top: titles in a row above the content. Tabs on Side: titles listed on the left (stacked on phones). Switch any time: the items stay the same.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "accordion": "Accordion",
+                                "top": "Tabs on Top",
+                                "side": "Tabs on Side"
+                            },
+                            "default_value": "top",
+                            "return_format": "value",
+                            "allow_null": 0,
+                            "layout": "horizontal"
+                        },
+                        {
+                            "key": "field_ps_tab_items",
+                            "label": "Items",
+                            "name": "ps_items",
+                            "type": "repeater",
+                            "instructions": "As tabs, the first item that is shown opens when the page loads. As an accordion, every item starts closed.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "min": 0,
+                            "max": 0,
+                            "button_label": "Add Item",
+                            "collapsed": "field_ps_tab_item_title",
+                            "pagination": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_ps_tab_show",
+                                    "label": "Show This Item",
+                                    "name": "ps_show",
+                                    "type": "true_false",
+                                    "instructions": "Hide to take the item off the page without deleting it.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "20",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "ui": 1,
+                                    "default_value": 1,
+                                    "ui_on_text": "Show",
+                                    "ui_off_text": "Hide",
+                                    "message": ""
+                                },
+                                {
+                                    "key": "field_ps_tab_icon",
+                                    "label": "Icon",
+                                    "name": "ps_image",
+                                    "type": "image",
+                                    "instructions": "Exactly 200 × 200 pixels.",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "15",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "id",
+                                    "library": "all",
+                                    "preview_size": "thumbnail",
+                                    "min_width": 200,
+                                    "max_width": 200,
+                                    "min_height": 200,
+                                    "max_height": 200
+                                },
+                                {
+                                    "key": "field_ps_tab_item_title",
+                                    "label": "Title",
+                                    "name": "ps_item_title",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "wrapper": {
+                                        "width": "45",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_ps_tab_content",
+                                    "label": "Content",
+                                    "name": "ps_content",
+                                    "type": "wysiwyg",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "tabs": "all",
+                                    "toolbar": "full",
+                                    "media_upload": 1,
+                                    "delay": 0
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_ps_table": {
+                    "key": "layout_ps_table",
+                    "name": "table",
+                    "label": "Table",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ps_table_section_show",
+                            "label": "Show This Section",
+                            "name": "ps_section_show",
+                            "type": "true_false",
+                            "instructions": "Hide to take the whole section off the page without deleting it (while testing, or for a while).",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 1,
+                            "ui_on_text": "Show",
+                            "ui_off_text": "Hide",
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_tb_title",
+                            "label": "Section Title",
+                            "name": "ps_title",
+                            "type": "text",
+                            "instructions": "Optional heading shown above this section.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_tb_anchor",
+                            "label": "Anchor ID",
+                            "name": "ps_anchor",
+                            "type": "text",
+                            "instructions": "Optional. For links like #hours. Letters, numbers and hyphens.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_tb_above",
+                            "label": "Show Above Page Content",
+                            "name": "ps_above",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 0,
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_tb_caption",
+                            "label": "Caption",
+                            "name": "ps_caption",
+                            "type": "text",
+                            "instructions": "Describes the table for screen-reader users. Not shown on screen.",
+                            "required": 1,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            }
+                        },
+                        {
+                            "key": "field_ps_tb_columns",
+                            "label": "Columns",
+                            "name": "ps_columns",
+                            "type": "button_group",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "2": "2",
+                                "3": "3",
+                                "4": "4",
+                                "5": "5",
+                                "6": "6"
+                            },
+                            "default_value": "3",
+                            "return_format": "value",
+                            "layout": "horizontal"
+                        },
+                        {
+                            "key": "field_ps_tb_row_headers",
+                            "label": "First Column Is Row Headers",
+                            "name": "ps_row_headers",
+                            "type": "true_false",
+                            "instructions": "Turn on when the first cell of each row names that row.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "20",
+                                "class": "",
+                                "id": ""
+                            },
+                            "ui": 1,
+                            "default_value": 0,
+                            "message": ""
+                        },
+                        {
+                            "key": "field_ps_tb_head",
+                            "label": "Column Headings",
+                            "name": "ps_head",
+                            "type": "group",
+                            "instructions": "Required for accessibility: every column needs a heading.",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "sub_fields": [
+                                {
+                                    "key": "field_ps_tb_h_1",
+                                    "label": "Heading 1",
+                                    "name": "h_1",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_ps_tb_h_2",
+                                    "label": "Heading 2",
+                                    "name": "h_2",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_ps_tb_h_3",
+                                    "label": "Heading 3",
+                                    "name": "h_3",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_ps_tb_h_4",
+                                    "label": "Heading 4",
+                                    "name": "h_4",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_ps_tb_h_5",
+                                    "label": "Heading 5",
+                                    "name": "h_5",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_ps_tb_h_6",
+                                    "label": "Heading 6",
+                                    "name": "h_6",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_ps_tb_rows",
+                            "label": "Rows",
+                            "name": "ps_rows",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "block",
+                            "min": 0,
+                            "max": 0,
+                            "button_label": "Add Row",
+                            "collapsed": "",
+                            "pagination": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_ps_tb_c_1",
+                                    "label": "Column 1",
+                                    "name": "c_1",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 2,
+                                    "new_lines": "br"
+                                },
+                                {
+                                    "key": "field_ps_tb_c_2",
+                                    "label": "Column 2",
+                                    "name": "c_2",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 2,
+                                    "new_lines": "br"
+                                },
+                                {
+                                    "key": "field_ps_tb_c_3",
+                                    "label": "Column 3",
+                                    "name": "c_3",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 2,
+                                    "new_lines": "br"
+                                },
+                                {
+                                    "key": "field_ps_tb_c_4",
+                                    "label": "Column 4",
+                                    "name": "c_4",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 2,
+                                    "new_lines": "br"
+                                },
+                                {
+                                    "key": "field_ps_tb_c_5",
+                                    "label": "Column 5",
+                                    "name": "c_5",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 2,
+                                    "new_lines": "br"
+                                },
+                                {
+                                    "key": "field_ps_tb_c_6",
+                                    "label": "Column 6",
+                                    "name": "c_6",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "rows": 2,
+                                    "new_lines": "br"
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                }
+            },
+            "button_label": "Add Section",
+            "min": "",
+            "max": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "page"
+            },
+            {
+                "param": "page_template",
+                "operator": "!=",
+                "value": "page-templates/home.php"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "post"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "guide"
+            }
+        ]
+    ],
+    "menu_order": 10,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Flexible page sections. Loaded from inc/page-sections/page-sections.json. Excluded page templates are set in ionic_ps_excluded_templates() (page-sections.php), which rewrites the page rule on load.",
+    "show_in_rest": 0
+}
