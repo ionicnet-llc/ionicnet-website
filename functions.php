@@ -14,7 +14,8 @@ require_once get_theme_file_path( 'inc/announcements/announcements.php' ); // An
 require_once get_theme_file_path( 'inc/ionic-seo/ionic-seo.php' );
 require_once get_theme_file_path( 'inc/image-optimizer/image-optimizer.php' );
 
-/* Favicon: only printed when the file exists, so a missing icon doesn't cost a 404 on every page. */
+/* Favicon: ionicnet-icon.svg (browsers) and apple-touch-icon.png (phones). favicon.ico is copied to the website's root folder for anything that asks for /favicon.ico. */
+add_action( 'login_head', 'ionicnet_favicon', 100 );
 add_action( 'admin_head', 'ionicnet_favicon', 100 );
 add_action( 'wp_head', 'ionicnet_favicon', 100 );
 function ionicnet_favicon() {
@@ -23,6 +24,7 @@ function ionicnet_favicon() {
 		return;
 	}
 	printf( '<link rel="icon" type="image/svg+xml" href="%s">' . "\n", esc_url( get_theme_file_uri( 'assets/images/ionicnet-icon.svg' ) . '?ver=' . filemtime( $file ) ) );
+	printf( '<link rel="apple-touch-icon" href="%s">' . "\n", esc_url( get_theme_file_uri( 'assets/images/apple-touch-icon.png' ) ) );
 }
 
 add_theme_support( 'title-tag' );
