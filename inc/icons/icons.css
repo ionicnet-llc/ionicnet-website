@@ -1,0 +1,21 @@
+/* Icons (inc/icons): only the Font Awesome Free 6.7.2 icons this website uses, in one local font. Icons: CC BY 4.0, font: SIL OFL 1.1, fontawesome.com/license/free. Joined into production.css by inc/js-bundle. */
+@font-face { font-family: "IonicNet Icons"; font-style: normal; font-weight: 100 900; font-display: block; src: url("ionicnet-icons.woff2") format("woff2"); }
+body.ionic-website .fa, body.ionic-website .fa-solid, body.ionic-website .fa-regular, body.ionic-website .fa-light, body.ionic-website .fa-thin, body.ionic-website .fa-brands, body.ionic-website .fas, body.ionic-website .far, body.ionic-website .fal, body.ionic-website .fat, body.ionic-website .fab { font-family: "IonicNet Icons"; font-weight: 400; }
+.fa-circle::before { content: "\f111"; }
+.fa-bars::before { content: "\f0c9"; }
+.fa-arrow-up-right-from-square::before { content: "\f08e"; }
+.fa-file-lines::before { content: "\f15c"; }
+.fa-universal-access::before { content: "\f29a"; }
+.fa-user-check::before { content: "\f4fc"; }
+.fa-book-open::before { content: "\f518"; }
+.fa-pen-ruler::before { content: "\f5ae"; }
+.fa-bullhorn::before { content: "\f0a1"; }
+.fa-file-pdf::before { content: "\f1c1"; }
+.fa-pen-fancy::before { content: "\f5ac"; }
+.fa-scale-balanced::before { content: "\f24e"; }
+.fa-check::before { content: "\f00c"; }
+.fa-x::before { content: "\58"; }
+.fa-facebook-square::before { content: "\f082"; }
+.fa-instagram::before { content: "\f16d"; }
+.fa-linkedin-in::before { content: "\f0e1"; }
+.fa-wordpress::before { content: "\f19a"; }
