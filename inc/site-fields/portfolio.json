@@ -66,12 +66,12 @@
             "maxlength": ""
         },
         {
-            "key": "field_680441f293fd5",
-            "label": "WCAG Pass",
-            "name": "wcag_pass",
+            "key": "field_ionicnet_portfolio_live_url",
+            "label": "Live Website",
+            "name": "live_url",
             "aria-label": "",
-            "type": "radio",
-            "instructions": "",
+            "type": "url",
+            "instructions": "The address of the live website, for example https://roxburylibrary.org. Leave empty while the website isn't launched: no link shows.",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -79,18 +79,9 @@
                 "class": "",
                 "id": ""
             },
-            "choices": {
-                "no": "No",
-                "one": "2.1AA",
-                "two": "2.2AA"
-            },
-            "default_value": "no",
-            "return_format": "value",
-            "allow_null": 0,
-            "other_choice": 0,
-            "allow_in_bindings": 0,
-            "layout": "horizontal",
-            "save_other_choice": 0
+            "default_value": "",
+            "placeholder": "https://",
+            "allow_in_bindings": 0
         }
     ],
     "location": [

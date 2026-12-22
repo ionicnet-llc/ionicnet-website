@@ -18,7 +18,7 @@
  *   portfolio.json            Portfolio                               group_5bb14b329d9c8
  *
  * Fields no template used were left out: logos2 (home), the first services repeater (home, always empty),
- * services_section_title and services_intro (Solutions), case_study (Portfolio). Groups not brought over, for the same
+ * services_section_title and services_intro (Solutions), case_study and wcag_pass (Portfolio). Groups not brought over, for the same
  * reason: Alerts, Essential reads, Stats, Mission, Why Us. Their saved content stays in the database.
  *
  * Case Studies (inc/case-studies) and Page Sections (inc/page-sections) load their own groups.

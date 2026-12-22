@@ -71,13 +71,8 @@
         <?php if(get_field('date')): ?>
         <p><strong>Launch Date:</strong> <?php echo acf_esc_html(get_field('date'));?> </p>
         <?php endif; ?>
-        <?php
-        $wcag = get_field( 'wcag_pass' );
-        $dir = get_template_directory_uri();
-        if ( $wcag === 'one' ): ?>
-        <p> <img class="wcag" src="<?php echo $dir; ?>/assets/images/wcag2.1AA.svg?ver=1a" alt="This library website meets WCAG 2.1 AA accessibility standards"> </p>
-        <?php elseif ($wcag === 'two') : ?>
-        <p> <img class="wcag" src="<?php echo $dir; ?>/assets/images/wcag2.2AA.svg?ver=1a" alt="This library website meets WCAG 2.2 AA accessibility standards"> </p>
+        <?php if ( $live = get_field( 'live_url' ) ) : ?>
+        <p><a class="portfolio-live" href="<?php echo esc_url( $live ); ?>">Visit the website<span class="ion-sr-only">: <?php the_title(); ?></span></a></p>
         <?php endif; ?>
         <?php if ( $full ) : ?><a href="<?php echo esc_url($full[0]); ?>" data-lightbox="screenshots" data-alt="<?php echo esc_attr( sprintf( __( 'Screenshot of %s', 'ionicnet' ), get_the_title() ) ); ?>" class="ion-btn ion-btn-primary ion-mt-1 ion-mt-lg-5">Zoom Screenshot<span class="ion-sr-only">: <?php the_title(); ?></span></a><?php endif; ?> </div>
        <div class="ion-col-lg-6 ion-text-center">

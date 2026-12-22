@@ -199,7 +199,8 @@ body.ionic-website .postarea{margin-top: 4rem}
 
 
 /*images*/
-body.ionic-website .wcag{max-height:3.2rem}
+body.ionic-website .portfolio-live{color:#a3084f; font-weight:600; text-decoration:underline; text-underline-offset:.2em}
+body.ionic-website .portfolio-live:hover{text-decoration-thickness:2px}
 body.ionic-website img { max-width: 100%; height: auto }
 body.ionic-website img.centered { display: block; margin-left: auto; margin-right: auto; margin-bottom: 10px; padding: 0px; }
 body.ionic-website img.alignnone { padding: 0px; margin: 0px 0px 10px 0px; display: inline; }
